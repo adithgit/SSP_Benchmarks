@@ -1,0 +1,12 @@
+# Apple Instruments Trace Files
+*.trace
+*.trace/
+
+# Compiled Benchmark Executables
+*_bench
+
+# macOS Custom Attributes
+.DS_Store
+
+# Object files (if any)
+*.o

@@ -1,0 +1,1668 @@
+Machine model: Mac16,12
+OS version: 25D125
+Boot arguments: 
+Boot time: Wed Mar 25 11:16:47 2026
+
+
+
+*** Sampled system activity (Fri Apr 24 10:34:51 2026 +0530) (1006.12ms elapsed) ***
+
+*** Running tasks ***
+
+Name                               ID     CPU ms/s  User%  Deadlines (<2 ms, 2-5 ms)  Wakeups (Intr, Pkg idle)
+Instruments                        55774  96.87     48.38  2.98    0.00               141.87  31.75             
+com.apple.appkit.xpc.openAndSave   55828  41.54     84.80  0.00    0.00               2.98    0.99              
+WindowServer                       401    312.20    74.86  46.63   0.00               269.86  83.34             
+kernel_task                        0      169.20    0.00   612.14  0.00               3996.28 842.31            
+DEAD_TASKS                         -1     87.15     36.60  3.98    0.00               5.96    0.99              
+com.apple.dt.instruments.dtsecur   61230  47.53     3.49   0.00    0.00               0.99    0.00              
+fileproviderd                      641    114.98    72.68  0.00    0.00               7.94    0.00              
+sysmond                            36147  17.70     24.76  0.00    0.00               0.00    0.00              
+logd                               327    85.05     64.74  0.00    0.00               0.00    0.00              
+UserNotificationCenter             4294   73.35     88.89  0.00    0.00               28.77   0.00              
+powermetrics                       64722  12.11     8.16   0.00    0.00               0.99    0.00              
+cloudd                             87200  67.00     80.94  0.00    0.00               0.99    0.00              
+BiomeAgent                         599    42.69     48.02  0.00    0.00               0.00    0.00              
+bird                               28152  65.80     63.39  0.00    0.00               1.98    0.00              
+WindowManager                      587    25.27     93.80  0.00    0.00               1.98    0.00              
+nsurlsessiond                      618    48.75     74.47  0.00    0.00               11.91   3.97              
+dasd                               380    31.41     64.92  0.99    0.00               0.99    0.00              
+Google Chrome                      1039   19.03     76.56  0.00    0.00               20.83   2.98              
+runningboardd                      407    18.17     77.35  0.00    0.00               3.97    1.98              
+PerfPowerServices                  60228  17.11     36.81  0.00    0.00               0.00    0.00              
+fseventsd                          331    21.36     29.99  2.98    0.00               34.72   2.98              
+sleep                              64729  2.54      44.62  0.00    0.00               0.00    0.00              
+trustd                             638    21.97     89.62  0.00    0.00               0.00    0.00              
+Finder                             611    24.06     88.95  0.00    0.00               1.98    0.00              
+tccd                               402    9.50      48.86  0.00    0.00               0.00    0.00              
+com.apple.appkit.xpc.openAndSave   8182   10.20     70.06  0.00    0.00               0.99    0.00              
+uncd                               64730  38.14     55.01  0.00    0.00               0.00    0.00              
+com.apple.CloudDocs.iCloudDriveF   737    13.01     73.11  0.00    0.00               0.00    0.00              
+WhatsApp                           57897  17.06     81.16  0.00    0.00               137.91  33.73             
+sleep                              64727  2.47      39.67  0.00    0.00               0.00    0.00              
+language_server_macos_arm          57720  9.85      47.70  476.22  22.82              557.57  74.41             
+IntelligencePlatformComputeServi   43536  6.30      63.38  0.00    0.00               0.00    0.00              
+language_server_macos_arm          57613  8.60      46.90  335.34  12.90              497.06  59.53             
+mds                                356    8.01      47.56  0.00    0.00               24.80   0.99              
+loginwindow                        404    9.99      67.21  0.00    0.00               13.89   2.98              
+filecoordinationd                  636    7.87      65.90  0.00    0.00               0.00    0.00              
+launchd                            1      10.27     56.70  0.00    0.00               0.00    0.00              
+ttas_moderate_bench                64716  0.38      40.25  0.00    0.00               0.00    0.00              
+secd                               616    7.94      81.29  0.00    0.00               0.00    0.00              
+Antigravity Helper                 57619  7.21      51.65  8.93    0.99               16.87   3.97              
+Antigravity Helper (Renderer)      57609  10.02     93.72  0.00    0.00               0.99    0.00              
+UserEventAgent                     582    9.30      78.13  0.00    0.00               1.98    0.99              
+com.apple.DriverKit-AppleBCMWLAN   549    12.73     70.60  0.00    0.00               172.63  35.72             
+Activity Monitor                   38244  6.32      86.50  0.00    0.00               4.96    0.00              
+Antigravity Helper (Plugin)        57622  5.54      82.79  2.98    0.00               5.95    0.99              
+mds_stores                         571    4.76      45.57  0.00    0.00               0.00    0.00              
+opendirectoryd                     368    3.35      40.82  0.00    0.00               0.00    0.00              
+bluetoothd                         393    6.16      69.46  0.00    0.00               0.99    0.00              
+mDNSResponder                      515    9.78      62.20  29.76   0.99               41.67   14.88             
+ContextStoreAgent                  32867  3.41      72.05  0.00    0.00               0.00    0.00              
+launchservicesd                    371    4.63      65.62  0.00    0.00               0.00    0.00              
+trustd                             414    2.36      83.93  0.00    0.00               0.00    0.00              
+proactived                         32870  2.92      55.51  0.00    0.00               0.00    0.00              
+tccd                               14382  5.35      37.83  0.00    0.00               0.00    0.00              
+rtcreportingd                      32774  7.85      64.46  0.00    0.00               0.00    0.00              
+distnoted                          580    4.94      86.50  0.00    0.00               0.00    0.00              
+bash                               64482  3.90      6.92   0.00    0.00               0.00    0.00              
+accountsd                          631    2.44      87.15  0.00    0.00               0.00    0.00              
+bash                               64478  0.65      20.12  4.96    0.00               4.96    2.98              
+powerd                             341    2.35      43.65  0.00    0.00               0.00    0.00              
+com.apple.dt.instruments.dtsecur   55826  0.32      22.57  0.00    0.00               0.00    0.00              
+gamepolicyd                        1044   2.17      68.25  0.00    0.00               0.00    0.00              
+Google Chrome Helper               40700  4.65      44.76  0.00    0.00               0.00    0.00              
+contextstored                      366    2.69      66.28  0.00    0.00               0.00    0.00              
+notifyd                            394    3.33      52.65  0.00    0.00               0.00    0.00              
+QuickLookUIService                 55829  0.28      40.07  0.00    0.00               0.00    0.00              
+ThemeWidgetControlViewService      61936  0.26      52.97  0.00    0.00               0.00    0.00              
+corespotlightd                     671    3.45      65.52  0.00    0.00               0.00    0.00              
+Antigravity Helper                 57621  1.61      69.52  1.98    0.00               4.96    0.99              
+symptomsd                          490    2.91      67.66  0.00    0.00               0.00    0.00              
+duetexpertd                        28266  2.02      48.31  0.00    0.00               0.00    0.00              
+adid                               35214  1.32      37.92  0.00    0.00               0.00    0.00              
+DTServiceHub                       55824  0.13      72.57  0.00    0.00               0.00    0.00              
+Electron                           57602  0.98      81.91  0.99    0.00               1.98    0.00              
+akd                                754    1.77      53.21  0.00    0.00               0.00    0.00              
+syslogd                            363    1.23      31.31  0.00    0.00               0.99    0.99              
+usermanagerd                       17928  2.14      55.73  0.00    0.00               0.00    0.00              
+milod                              35751  1.66      71.85  0.00    0.00               0.00    0.00              
+QLPreviewGenerationExtension       19629  0.29      55.20  0.00    0.00               0.99    0.00              
+sharingd                           717    1.79      72.13  0.00    0.00               0.99    0.00              
+QuickLookUIService                 8183   0.27      59.15  0.00    0.00               0.99    0.00              
+com.apple.SafariPlatformSupport.   1066   0.26      60.37  0.00    0.00               0.99    0.00              
+cfprefsd                           581    1.81      40.22  0.00    0.00               0.00    0.00              
+CloudTelemetryService              87202  2.27      55.60  0.00    0.00               0.00    0.00              
+nearbyd                            688    1.31      60.87  0.00    0.00               0.99    0.99              
+CursorUIViewService                750    0.57      63.91  0.00    0.00               0.99    0.00              
+Spotlight                          740    0.92      59.73  0.00    0.00               0.00    0.00              
+spotlightknowledged                53392  2.02      34.09  0.00    0.00               0.00    0.00              
+revisiond                          388    1.29      44.42  0.00    0.00               0.99    0.00              
+LookupViewService                  49845  0.33      59.18  0.00    0.00               0.99    0.00              
+com.apple.SafariPlatformSupport.   8189   0.29      60.13  0.00    0.00               0.99    0.00              
+universalaccessd                   592    0.46      73.55  0.00    0.00               0.00    0.00              
+PAH_Extension                      751    0.97      63.18  0.00    0.00               0.99    0.00              
+contentlinkingd                    33750  0.17      33.93  0.00    0.00               0.00    0.00              
+corebrightnessd                    396    1.20      52.96  0.00    0.00               0.00    0.00              
+SiriNCService                      34287  0.46      63.21  0.00    0.00               1.98    0.00              
+sandboxd                           51408  0.68      45.20  0.00    0.00               0.00    0.00              
+useractivityd                      700    0.80      54.41  0.00    0.00               0.99    0.00              
+distnoted                          383    0.83      50.11  0.00    0.00               0.00    0.00              
+suggestd                           28140  0.52      47.11  0.00    0.00               0.00    0.00              
+Notes                              5369   1.79      59.76  0.00    0.00               36.71   3.97              
+callservicesd                      15580  0.90      54.44  0.00    0.00               0.00    0.00              
+com.apple.quicklook.ThumbnailsAg   51624  0.75      22.87  0.00    0.00               0.99    0.00              
+airportd                           466    0.80      54.52  0.00    0.00               2.98    1.98              
+ShareSheetUI                       36281  0.41      58.40  0.00    0.00               0.99    0.00              
+com.apple.SafariPlatformSupport.   59135  0.35      55.43  0.00    0.00               0.00    0.00              
+syspolicyd                         498    0.88      55.56  0.00    0.00               1.98    0.99              
+ThemeWidgetControlViewService      56775  0.34      55.34  0.00    0.00               0.99    0.00              
+com.apple.appkit.xpc.openAndSave   61615  0.35      56.95  0.00    0.00               0.00    0.00              
+ThemeWidgetControlViewService      62769  0.47      54.88  0.00    0.00               0.00    0.00              
+com.apple.SafariPlatformSupport.   16362  0.33      59.78  0.00    0.00               0.99    0.00              
+QuickLookUIService                 61616  0.39      56.50  0.00    0.00               0.00    0.00              
+com.apple.SafariPlatformSupport.   57623  0.31      57.66  0.00    0.00               0.00    0.00              
+ThemeWidgetControlViewService      59076  0.32      56.88  0.00    0.00               0.00    0.00              
+UserEventAgent                     329    0.63      53.86  0.00    0.00               0.00    0.00              
+gamed                              57873  0.35      49.79  0.00    0.00               0.00    0.00              
+intelligencecontextd               53880  0.43      49.12  0.00    0.00               0.00    0.00              
+TextInputMenuAgent                 722    0.30      50.01  0.00    0.00               0.00    0.00              
+audioclocksyncd                    510    0.64      60.59  0.00    0.00               0.00    0.00              
+locationd                          376    1.14      23.04  0.00    0.00               1.98    0.00              
+Google Chrome Helper (Renderer)    40744  0.53      83.49  0.00    0.00               0.99    0.00              
+xprotectd                          367    0.44      81.61  0.00    0.00               0.99    0.99              
+analyticsd                         420    0.42      39.59  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    57491  1.27      21.48  0.00    0.00               0.99    0.99              
+watchdogd                          352    0.85      12.50  0.00    0.00               0.99    0.99              
+ViewBridgeAuxiliary                663    0.14      58.91  0.00    0.00               0.00    0.00              
+CommCenter                         35604  0.53      21.07  0.00    0.00               0.00    0.00              
+AssetCacheLocatorService           51406  0.45      26.86  0.00    0.00               0.00    0.00              
+cameracaptured                     537    0.28      30.90  0.00    0.00               2.98    0.00              
+Google Chrome Helper               1422   0.69      83.59  0.00    0.00               1.98    0.00              
+TV                                 51184  0.24      58.00  0.00    0.00               1.98    0.00              
+vm_stat                            64718  0.22      7.88   0.00    0.00               0.99    0.00              
+assistantd                         28112  0.48      10.84  0.00    0.00               0.99    0.00              
+sudo                               64719  0.06      24.12  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    59090  0.47      95.74  0.99    0.00               1.98    0.99              
+apsd                               370    0.10      37.72  0.00    0.00               0.99    0.00              
+distnoted                          468    0.13      39.28  0.00    0.00               0.00    0.00              
+gamecontrolleragentd               59570  0.07      40.96  0.00    0.00               0.99    0.00              
+distnoted                          436    0.11      33.31  0.00    0.00               0.00    0.00              
+distnoted                          480    0.11      33.23  0.00    0.00               0.00    0.00              
+lockoutagent                       619    0.14      34.31  0.00    0.00               0.99    0.00              
+distnoted                          607    0.10      33.98  0.00    0.00               0.00    0.00              
+distnoted                          540    0.10      34.77  0.00    0.00               0.00    0.00              
+distnoted                          516    0.10      34.46  0.00    0.00               0.00    0.00              
+distnoted                          872    0.10      35.87  0.00    0.00               0.00    0.00              
+configd                            339    0.16      19.39  0.00    0.00               0.00    0.00              
+thermalmonitord                    365    0.11      52.55  0.00    0.00               0.99    0.99              
+distnoted                          817    0.09      36.02  0.00    0.00               0.00    0.00              
+distnoted                          2305   0.09      34.05  0.00    0.00               0.00    0.00              
+distnoted                          880    0.09      36.14  0.00    0.00               0.00    0.00              
+SafariBookmarksSyncAgent           34205  0.11      54.20  0.00    0.00               0.99    0.00              
+distnoted                          915    0.09      33.61  0.00    0.00               0.00    0.00              
+distnoted                          629    0.09      35.88  0.00    0.00               0.00    0.00              
+distnoted                          857    0.09      34.87  0.00    0.00               0.00    0.00              
+distnoted                          849    0.09      34.46  0.00    0.00               0.00    0.00              
+distnoted                          830    0.09      34.59  0.00    0.00               0.00    0.00              
+distnoted                          57894  0.09      35.41  0.00    0.00               0.00    0.00              
+distnoted                          550    0.09      35.39  0.00    0.00               0.00    0.00              
+distnoted                          567    0.09      36.04  0.00    0.00               0.00    0.00              
+distnoted                          1007   0.09      35.68  0.00    0.00               0.00    0.00              
+Google Chrome Helper               1053   0.12      65.06  0.00    0.00               0.99    0.00              
+Google Chrome Helper               1049   0.04      15.81  0.00    0.00               0.99    0.00              
+com.apple.cmio.registerassistant   398    0.08      13.74  0.00    0.00               0.99    0.99              
+searchpartyuseragent               35240  0.04      49.62  0.00    0.00               0.99    0.99              
+Antigravity Helper (Plugin)        59496  0.12      67.93  0.99    0.00               1.98    0.99              
+wifip2pd                           27008  0.04      41.35  0.00    0.00               0.00    0.00              
+VTDecoderXPCService                55634  0.03      37.41  0.00    0.00               0.99    0.00              
+Antigravity Helper (Plugin)        59495  0.11      67.67  0.99    0.00               1.98    0.99              
+Antigravity Helper (Plugin)        59520  0.09      78.54  0.99    0.00               1.98    0.99              
+iconservicesagent                  50766  0.04      28.97  0.00    0.00               0.99    0.00              
+extensionkitservice                51654  0.08      26.59  0.00    0.00               0.99    0.00              
+TextThumbnailExtension             54456  0.01      0.00   0.00    0.00               0.00    0.00              
+mDNSResponderHelper                527    0.03      52.16  0.00    0.00               0.99    0.00              
+automountd                         639    0.02      42.86  0.00    0.00               0.99    0.00              
+natpmpd                            64430  0.03      27.70  0.00    0.00               0.99    0.99              
+ALL_TASKS                          -2     1791.04   58.18  1537.59 37.77              6133.45 1225.50           
+
+
+*** Sampled system activity (Fri Apr 24 10:34:52 2026 +0530) (1015.00ms elapsed) ***
+
+*** Running tasks ***
+
+Name                               ID     CPU ms/s  User%  Deadlines (<2 ms, 2-5 ms)  Wakeups (Intr, Pkg idle)
+WindowServer                       401    367.14    73.10  47.24   0.00               304.11  78.73             
+DEAD_TASKS                         -1     217.01    58.25  0.00    0.00               3.94    0.00              
+sysmond                            36147  36.52     25.46  0.00    0.00               0.00    0.00              
+com.apple.dt.instruments.dtsecur   61230  38.11     0.03   0.00    0.00               0.98    0.00              
+fileproviderd                      641    80.26     73.70  0.00    0.00               6.89    0.98              
+Google Chrome                      1039   58.79     78.94  0.00    0.00               50.19   5.91              
+Finder                             611    65.13     73.14  0.00    0.00               38.38   9.84              
+nsurlsessiond                      618    95.69     76.97  0.00    0.00               15.75   3.94              
+kernel_task                        0      109.86    0.00   461.58  0.00               1431.99 446.82            
+runningboardd                      407    33.59     93.18  0.00    0.00               0.98    0.00              
+Instruments                        55774  48.36     78.39  0.00    0.00               129.91  35.43             
+cloudd                             87200  54.92     81.75  0.00    0.00               6.89    0.98              
+mds                                356    21.33     40.94  0.00    0.00               5.91    0.00              
+UserNotificationCenter             4294   36.31     67.30  0.00    0.00               52.16   1.97              
+mds_stores                         571    12.52     48.79  0.00    0.00               0.00    0.00              
+loginwindow                        404    30.94     66.70  0.00    0.00               43.30   1.97              
+powermetrics                       64722  18.72     7.20   0.00    0.00               0.98    0.00              
+trustd                             638    24.28     93.34  0.00    0.00               0.00    0.00              
+dasd                               380    19.00     74.77  1.97    0.00               1.97    0.00              
+com.apple.appkit.xpc.openAndSave   8182   13.69     50.93  0.00    0.00               0.98    0.00              
+Activity Monitor                   38244  21.99     51.76  0.00    0.00               5.91    0.00              
+com.apple.appkit.xpc.openAndSave   55828  13.72     44.89  0.00    0.00               1.97    0.00              
+Antigravity Helper                 57619  4.55      48.88  6.89    0.00               11.81   2.95              
+sleep                              64736  5.78      42.99  0.00    0.00               0.00    0.00              
+logd                               327    13.64     61.37  0.00    0.00               0.00    0.00              
+bird                               28152  9.27      70.02  0.00    0.00               1.97    0.00              
+WhatsApp                           57897  18.11     77.42  0.00    0.00               136.80  40.35             
+com.apple.CloudDocs.iCloudDriveF   737    5.23      75.36  0.00    0.00               0.00    0.00              
+locationd                          376    3.86      92.22  0.00    0.00               1.97    0.00              
+Antigravity Helper (Renderer)      57609  8.09      91.65  0.00    0.00               1.97    0.98              
+com.apple.DriverKit-AppleBCMWLAN   549    15.00     70.70  0.00    0.00               178.14  49.21             
+mDNSResponder                      515    11.54     72.58  29.53   1.97               43.30   6.89              
+language_server_macos_arm          57613  8.44      45.14  275.57  11.81              435.99  114.17            
+bash                               64478  2.19      19.46  4.92    0.00               4.92    0.00              
+language_server_macos_arm          57720  8.31      44.20  405.48  20.67              486.19  140.74            
+tccd                               402    8.01      53.30  0.00    0.00               0.00    0.00              
+launchd                            1      5.57      51.50  0.00    0.00               0.00    0.00              
+launchservicesd                    371    4.28      46.85  0.00    0.00               0.00    0.00              
+Google Chrome Helper               40700  3.22      47.95  0.00    0.00               1.97    0.98              
+fseventsd                          331    8.53      21.36  0.98    0.00               10.83   2.95              
+accountsd                          631    3.38      85.49  0.00    0.00               0.00    0.00              
+Antigravity Helper (Plugin)        57622  8.20      86.34  0.98    0.00               2.95    0.98              
+symptomsd                          490    5.38      62.81  0.00    0.00               0.98    0.00              
+NotificationCenter                 697    6.41      89.50  0.00    0.00               0.98    0.00              
+adid                               35214  4.03      47.90  0.00    0.00               0.00    0.00              
+akd                                754    4.63      68.97  0.00    0.00               0.00    0.00              
+rtcreportingd                      32774  3.41      73.61  0.00    0.00               1.97    0.00              
+Google Chrome Helper (Renderer)    64679  6.48      63.09  0.98    0.00               3.94    0.00              
+notifyd                            394    2.76      58.23  0.00    0.00               0.00    0.00              
+airportd                           466    3.17      65.22  0.00    0.00               2.95    0.00              
+powerd                             341    2.27      49.29  0.00    0.00               0.00    0.00              
+trustd                             414    2.82      88.98  0.00    0.00               0.00    0.00              
+diskarbitrationd                   359    1.58      60.41  0.00    0.00               0.00    0.00              
+bluetoothd                         393    3.76      74.93  0.00    0.00               0.00    0.00              
+filecoordinationd                  636    2.29      61.47  0.00    0.00               0.98    0.00              
+Electron                           57602  2.04      85.25  0.98    0.00               2.95    0.98              
+usermanagerd                       17928  1.48      56.26  0.00    0.00               0.00    0.00              
+opendirectoryd                     368    1.31      50.60  0.00    0.00               0.00    0.00              
+CloudTelemetryService              87202  2.27      65.79  0.00    0.00               0.98    0.00              
+contextstored                      366    0.86      65.49  0.00    0.00               0.00    0.00              
+milod                              35751  1.03      76.26  0.00    0.00               0.00    0.00              
+PerfPowerServices                  60228  1.08      70.05  0.00    0.00               0.98    0.98              
+corebrightnessd                    396    1.47      56.97  0.00    0.00               0.00    0.00              
+nearbyd                            688    0.76      67.60  0.00    0.00               0.00    0.00              
+Notes                              5369   1.78      58.62  0.00    0.00               36.41   4.92              
+Google Chrome Helper (Renderer)    57491  0.74      89.99  0.00    0.00               1.97    0.98              
+rapportd                           613    0.93      52.41  0.00    0.00               0.00    0.00              
+sharingd                           717    0.87      79.59  0.00    0.00               0.00    0.00              
+WindowManager                      587    0.45      54.73  0.00    0.00               0.00    0.00              
+syspolicyd                         498    0.59      57.64  0.00    0.00               0.98    0.00              
+cfprefsd                           403    0.38      16.13  0.00    0.00               0.00    0.00              
+audioclocksyncd                    510    0.55      60.11  0.00    0.00               0.00    0.00              
+systemstats                        335    0.49      26.06  0.00    0.00               0.00    0.00              
+lsd                                601    0.35      28.78  0.00    0.00               0.00    0.00              
+identityservicesd                  660    0.40      40.34  0.00    0.00               0.00    0.00              
+Antigravity Helper                 57607  0.09      86.73  0.00    0.00               0.98    0.00              
+callservicesd                      15580  0.61      24.07  0.00    0.00               0.00    0.00              
+Google Chrome Helper               1049   0.96      79.34  0.00    0.00               0.98    0.00              
+Google Chrome Helper (Renderer)    59090  0.52      93.25  0.98    0.00               3.94    1.97              
+Antigravity Helper                 57620  0.25      76.13  0.00    0.00               0.98    0.00              
+UserEventAgent                     329    0.17      28.96  0.00    0.00               0.00    0.00              
+UserEventAgent                     582    0.58      74.40  0.00    0.00               1.97    0.98              
+Google Chrome Helper (Renderer)    40744  0.70      80.59  0.00    0.00               0.98    0.00              
+sudo                               64719  0.12      22.48  0.00    0.00               0.00    0.00              
+cfprefsd                           581    0.13      46.09  0.00    0.00               0.00    0.00              
+audioanalyticsd                    51123  0.76      16.95  0.00    0.00               0.98    0.00              
+nsurlsessiond                      417    0.21      30.23  0.00    0.00               0.98    0.00              
+duetexpertd                        28266  0.31      65.56  0.00    0.00               0.00    0.00              
+gamepolicyd                        1044   0.32      40.70  0.00    0.00               3.94    0.00              
+QuickLookUIService                 8183   0.06      21.64  0.00    0.00               0.98    0.98              
+Antigravity Helper (GPU)           57606  0.05      23.71  0.00    0.00               0.98    0.00              
+TV                                 51184  0.14      64.42  0.00    0.00               0.98    0.00              
+lockoutagent                       619    0.12      31.21  0.00    0.00               0.98    0.00              
+cameracaptured                     537    0.09      38.01  0.00    0.00               1.97    1.97              
+thermalmonitord                    365    0.10      52.06  0.00    0.00               0.98    0.98              
+mediaanalysisd                     32902  0.07      17.03  0.00    0.00               0.98    0.00              
+Antigravity Helper (Plugin)        57618  0.21      90.78  0.00    0.00               0.98    0.00              
+vm_stat                            64718  0.18      15.28  0.00    0.00               0.98    0.98              
+com.apple.dock.extra               701    0.02      23.91  0.00    0.00               0.98    0.00              
+Antigravity Helper                 57617  0.12      83.25  0.00    0.00               0.98    0.98              
+wifip2pd                           27008  0.03      56.53  0.00    0.00               0.00    0.00              
+sandboxd                           51408  0.08      19.21  0.00    0.00               0.98    0.00              
+mDNSResponderHelper                527    0.02      44.75  0.00    0.00               0.98    0.00              
+natpmpd                            64430  0.02      30.93  0.00    0.00               0.98    0.00              
+Google Chrome Helper               1053   0.04      57.51  0.00    0.00               0.98    0.00              
+ALL_TASKS                          -2     1647.19   61.61  1239.41 34.48              3513.30 964.53            
+
+
+*** Sampled system activity (Fri Apr 24 10:34:53 2026 +0530) (1020.08ms elapsed) ***
+
+*** Running tasks ***
+
+Name                               ID     CPU ms/s  User%  Deadlines (<2 ms, 2-5 ms)  Wakeups (Intr, Pkg idle)
+ttas_moderate_bench                64716  544.34    98.91  0.00    0.00               0.00    0.00              
+WindowServer                       401    353.97    76.60  47.16   0.98               271.16  17.68             
+mediaanalysisd                     32902  526.60    79.03  0.00    0.00               0.00    0.00              
+sysmond                            36147  48.94     24.52  0.00    0.00               0.00    0.00              
+Instruments                        55774  51.22     84.06  0.00    0.00               89.40   10.81             
+mdworker_shared                    64740  106.15    74.41  0.00    0.00               0.00    0.00              
+mdworker_shared                    64739  99.50     71.72  0.00    0.00               0.00    0.00              
+DEAD_TASKS                         -1     52.17     40.04  0.00    0.00               1.96    0.00              
+com.apple.dt.instruments.dtsecur   61230  27.01     0.07   0.00    0.00               0.98    0.00              
+kernel_task                        0      134.56    0.00   392.99  0.98               3038.76 776.15            
+BiomeAgent                         599    35.05     48.26  0.00    0.00               0.00    0.00              
+Spotlight                          740    24.75     79.98  0.00    0.00               0.98    0.00              
+WindowManager                      587    20.91     91.26  0.00    0.00               1.96    0.00              
+fileproviderd                      641    32.57     85.53  0.00    0.00               4.91    0.00              
+tccd                               402    7.51      54.70  0.00    0.00               0.00    0.00              
+trustd                             638    33.00     92.91  0.00    0.00               0.00    0.00              
+tccd                               14382  21.52     45.33  0.00    0.00               0.00    0.00              
+Google Chrome                      1039   7.98      77.32  0.00    0.00               11.79   0.98              
+UserNotificationCenter             4294   31.09     83.61  0.00    0.00               7.86    0.00              
+Finder                             611    39.65     81.35  0.00    0.00               34.39   0.00              
+cloudd                             87200  30.11     75.69  0.00    0.00               6.88    0.00              
+mdworker_shared                    64687  18.27     74.58  0.00    0.00               0.00    0.00              
+bird                               28152  22.18     63.26  0.00    0.00               0.98    0.00              
+accountsd                          631    7.88      73.86  0.00    0.00               0.00    0.00              
+sleep                              64742  7.67      39.33  0.00    0.00               0.00    0.00              
+WhatsApp                           57897  23.58     80.12  0.00    0.00               132.63  10.81             
+ContextStoreAgent                  32867  7.41      70.71  0.00    0.00               0.00    0.00              
+mds_stores                         571    7.94      71.19  0.00    0.00               0.00    0.00              
+coreduetd                          28235  4.02      90.29  0.00    0.00               0.00    0.00              
+spotlightknowledged                1341   18.80     34.07  0.00    0.00               0.00    0.00              
+trustd                             414    1.47      90.04  0.00    0.00               0.00    0.00              
+distnoted                          580    5.20      86.66  0.00    0.00               0.00    0.00              
+Antigravity Helper (Renderer)      57609  7.59      93.78  0.00    0.00               0.98    0.00              
+mds                                356    11.02     48.46  0.00    0.00               6.88    0.98              
+language_server_macos_arm          57613  9.50      47.70  355.65  7.86               508.92  30.46             
+dasd                               380    8.25      72.66  0.00    0.00               0.98    0.00              
+logd                               327    10.11     55.60  0.00    0.00               0.00    0.00              
+launchd                            1      11.17     36.57  0.00    0.00               0.00    0.00              
+CloudTelemetryService              87202  9.87      81.53  0.00    0.00               0.00    0.00              
+nsurlsessiond                      618    12.82     73.01  0.00    0.00               2.95    0.00              
+fseventsd                          331    5.91      34.91  0.98    0.00               9.82    0.00              
+language_server_macos_arm          57720  8.51      47.66  367.44  18.67              448.00  21.61             
+IntelligencePlatformComputeServi   43536  3.43      71.64  0.00    0.00               0.00    0.00              
+CursorUIViewService                750    2.41      77.56  0.00    0.00               0.98    0.00              
+com.apple.CloudDocs.iCloudDriveF   737    6.00      71.19  0.00    0.00               0.00    0.00              
+loginwindow                        404    6.81      68.20  0.00    0.00               6.88    0.00              
+corespotlightd                     671    2.69      69.57  0.00    0.00               0.00    0.00              
+Activity Monitor                   38244  5.62      82.65  0.00    0.00               2.95    0.00              
+cfprefsd                           581    3.45      61.46  0.00    0.00               0.00    0.00              
+bash                               64478  2.76      18.85  4.91    0.00               4.91    0.98              
+proactived                         32870  1.94      63.79  0.00    0.00               0.00    0.00              
+powermetrics                       64722  9.47      12.02  0.00    0.00               0.98    0.00              
+runningboardd                      407    9.76      76.50  0.00    0.00               0.98    0.00              
+Antigravity Helper (Plugin)        57622  5.03      84.53  0.98    0.00               1.96    0.00              
+launchservicesd                    371    7.13      76.49  0.00    0.00               0.00    0.00              
+contextstored                      366    3.87      63.51  0.00    0.00               0.00    0.00              
+Antigravity Helper                 57619  4.56      46.56  8.84    1.96               15.72   3.93              
+suggestd                           28140  2.90      58.13  0.00    0.00               0.00    0.00              
+cfprefsd                           403    2.58      57.79  0.00    0.00               0.00    0.00              
+UserEventAgent                     582    1.24      82.18  0.00    0.00               0.00    0.00              
+com.apple.appkit.xpc.openAndSave   55828  2.78      64.65  0.00    0.00               3.93    0.00              
+com.apple.DriverKit-AppleBCMWLAN   549    7.31      72.22  0.00    0.00               65.83   6.88              
+opendirectoryd                     368    5.05      38.07  0.00    0.00               0.00    0.00              
+natpmpd                            64430  2.40      10.05  529.55  0.00               531.51  263.30            
+mDNSResponder                      515    6.13      69.50  17.68   0.98               28.49   1.96              
+notifyd                            394    4.02      60.54  0.00    0.00               0.00    0.00              
+PerfPowerServices                  60228  2.65      58.03  0.00    0.00               0.00    0.00              
+duetexpertd                        28266  1.68      69.61  0.00    0.00               0.00    0.00              
+powerd                             341    1.93      53.22  0.00    0.00               0.00    0.00              
+lsd                                601    2.37      41.56  0.00    0.00               0.00    0.00              
+com.apple.appkit.xpc.openAndSave   8182   2.34      65.67  0.00    0.00               0.98    0.00              
+universalaccessd                   592    1.07      64.50  0.00    0.00               0.00    0.00              
+Google Chrome Helper               40700  1.51      48.18  0.00    0.00               0.00    0.00              
+syspolicyd                         498    3.67      49.17  0.00    0.00               0.98    0.00              
+mdworker_shared                    64684  2.97      55.22  0.00    0.00               0.00    0.00              
+biomed                             25801  0.53      60.13  0.00    0.00               0.00    0.00              
+filecoordinationd                  636    2.21      57.91  0.00    0.00               0.00    0.00              
+SiriNCService                      34287  0.94      68.51  0.00    0.00               0.98    0.00              
+usermanagerd                       17928  0.95      59.32  0.00    0.00               0.00    0.00              
+Electron                           57602  1.39      87.69  0.00    0.00               0.00    0.00              
+ThemeWidgetControlViewService      62769  0.55      65.78  0.00    0.00               1.96    0.00              
+com.apple.SafariPlatformSupport.   1066   0.47      64.92  0.00    0.00               0.98    0.00              
+ThemeWidgetControlViewService      61936  0.50      64.79  0.00    0.00               0.98    0.00              
+corebrightnessd                    396    1.40      55.71  0.00    0.00               0.00    0.00              
+voicebankingd                      51192  0.91      44.50  0.00    0.00               0.00    0.00              
+com.apple.SafariPlatformSupport.   8189   0.46      65.16  0.00    0.00               0.98    0.00              
+QuickLookUIService                 8183   0.45      63.67  0.00    0.00               0.98    0.00              
+com.apple.SafariPlatformSupport.   59135  0.48      65.60  0.00    0.00               0.98    0.00              
+QLPreviewGenerationExtension       19629  0.36      64.68  0.00    0.00               0.98    0.00              
+spotlightknowledged                53392  0.38      53.45  0.00    0.00               0.00    0.00              
+QuickLookUIService                 55829  0.45      61.22  0.00    0.00               0.98    0.00              
+diskarbitrationd                   359    0.54      58.17  0.00    0.00               0.00    0.00              
+ThemeWidgetControlViewService      59076  0.44      62.81  0.00    0.00               0.98    0.00              
+com.apple.appkit.xpc.openAndSave   61615  0.94      60.31  0.00    0.00               0.98    0.00              
+LookupViewService                  49845  0.46      64.57  0.00    0.00               0.98    0.00              
+PAH_Extension                      751    0.74      64.57  0.00    0.00               0.98    0.00              
+Notes                              5369   1.84      60.75  0.00    0.00               37.33   0.98              
+com.apple.SafariPlatformSupport.   57623  0.48      64.34  0.00    0.00               0.98    0.00              
+sandboxd                           51408  1.30      48.36  0.00    0.00               0.98    0.00              
+symptomsd                          490    1.59      64.30  0.00    0.00               0.00    0.00              
+QuickLookUIService                 61616  0.60      63.37  0.00    0.00               0.98    0.00              
+gamepolicyd                        1044   1.24      69.41  0.00    0.00               0.00    0.00              
+ThemeWidgetControlViewService      56775  0.47      62.24  0.00    0.00               0.98    0.00              
+com.apple.SafariPlatformSupport.   16362  0.49      63.75  0.00    0.00               0.98    0.00              
+useractivityd                      700    0.53      58.39  0.00    0.00               0.98    0.00              
+gamed                              57873  0.36      60.07  0.00    0.00               0.00    0.00              
+ShareSheetUI                       36281  0.50      68.63  0.00    0.00               0.98    0.00              
+callservicesd                      15580  0.70      68.17  0.00    0.00               0.00    0.00              
+itunescloudd                       37016  0.64      37.83  0.00    0.00               0.00    0.00              
+contentlinkingd                    33750  0.16      53.95  0.00    0.00               0.00    0.00              
+airportd                           466    0.90      41.65  0.00    0.00               1.96    0.00              
+Antigravity Helper (GPU)           57606  1.48      92.85  0.00    0.00               0.98    0.00              
+TextInputMenuAgent                 722    0.33      59.52  0.00    0.00               0.00    0.00              
+audioclocksyncd                    510    0.78      57.58  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    40744  1.07      76.30  0.00    0.00               1.96    0.00              
+softwareupdated                    35314  0.64      9.39   0.00    0.00               0.98    0.00              
+WirelessRadioManagerd              511    0.78      25.92  0.00    0.00               0.00    0.00              
+ViewBridgeAuxiliary                663    0.25      57.16  0.00    0.00               0.00    0.00              
+sudo                               64719  0.09      23.27  0.00    0.00               0.00    0.00              
+chronod                            673    0.48      32.02  0.00    0.00               0.00    0.00              
+photolibraryd                      35756  0.53      26.93  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    59090  0.09      76.85  0.00    0.00               0.98    0.98              
+uncd                               64730  0.39      42.40  0.00    0.00               0.00    0.00              
+lockoutagent                       619    0.11      46.20  0.00    0.00               0.98    0.00              
+syncdefaultsd                      51195  0.27      16.38  0.00    0.00               0.00    0.00              
+bluetoothd                         393    0.27      51.58  0.00    0.00               0.00    0.00              
+nsurlsessiond                      417    0.14      47.29  0.00    0.00               0.98    0.00              
+CommCenter                         35604  0.24      49.37  0.00    0.00               0.00    0.00              
+thermalmonitord                    365    0.14      47.80  0.00    0.00               0.98    0.00              
+analyticsd                         420    0.29      22.19  0.00    0.00               0.00    0.00              
+vm_stat                            64718  0.03      25.74  0.00    0.00               0.98    0.00              
+locationd                          376    0.20      69.24  0.00    0.00               0.98    0.00              
+intelligencecontextd               53880  0.22      61.35  0.00    0.00               0.00    0.00              
+TV                                 51184  0.16      63.29  0.00    0.00               0.98    0.00              
+nearbyd                            688    0.17      40.46  0.00    0.00               0.98    0.00              
+com.apple.cmio.registerassistant   398    0.02      19.76  0.00    0.00               0.98    0.00              
+cameracaptured                     537    0.10      31.38  0.00    0.00               1.96    0.00              
+mDNSResponderHelper                527    0.03      40.85  0.00    0.00               0.98    0.00              
+Terminal                           52316  0.04      30.23  0.00    0.00               0.98    0.00              
+coreautha                          844    0.07      25.46  0.00    0.00               0.98    0.00              
+replayd                            59581  0.03      30.75  0.00    0.00               0.98    0.98              
+ControlCenter                      52737  0.07      25.28  0.00    0.00               0.98    0.00              
+Preview                            61611  0.05      25.71  0.00    0.00               0.98    0.00              
+sharingd                           717    0.06      68.65  0.00    0.00               0.00    0.00              
+wifip2pd                           27008  0.04      49.83  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    57491  0.04      75.40  0.00    0.00               0.98    0.00              
+ALL_TASKS                          -2     2562.91   72.94  1722.41 31.37              5320.16 1146.97           
+
+
+*** Sampled system activity (Fri Apr 24 10:34:54 2026 +0530) (1009.96ms elapsed) ***
+
+*** Running tasks ***
+
+Name                               ID     CPU ms/s  User%  Deadlines (<2 ms, 2-5 ms)  Wakeups (Intr, Pkg idle)
+ttas_moderate_bench                64716  7865.87   99.36  0.00    0.00               0.00    0.00              
+mediaanalysisd                     32902  521.79    87.64  0.00    0.00               0.00    0.00              
+WindowServer                       401    346.63    73.85  47.53   0.00               297.04  0.00              
+com.apple.dt.instruments.dtsecur   61230  13.94     0.05   0.00    0.00               0.99    0.00              
+fileproviderd                      641    92.75     74.83  0.00    0.00               5.94    0.00              
+Google Chrome                      1039   30.40     79.47  0.00    0.00               52.48   0.00              
+Instruments                        55774  14.85     68.32  0.00    0.00               138.62  0.00              
+sysmond                            36147  66.86     24.98  0.00    0.00               0.00    0.00              
+tccd                               14382  15.11     58.34  0.00    0.00               0.00    0.00              
+syspolicyd                         498    6.86      95.40  0.00    0.00               0.99    0.00              
+Finder                             611    63.27     62.33  0.00    0.00               34.65   0.00              
+kernel_task                        0      85.68     0.00   513.87  0.00               4541.69 0.00              
+cloudd                             87200  58.82     84.08  0.00    0.00               1.98    0.00              
+com.apple.appkit.xpc.openAndSave   8182   12.44     56.28  0.00    0.00               0.99    0.00              
+com.apple.appkit.xpc.openAndSave   55828  11.61     55.61  0.00    0.00               0.99    0.00              
+Activity Monitor                   38244  10.46     95.96  0.00    0.00               2.97    0.00              
+bird                               28152  39.25     65.39  0.00    0.00               0.99    0.00              
+nsurlsessiond                      618    39.31     76.16  0.00    0.00               10.89   0.00              
+mds                                356    27.96     38.43  0.00    0.00               15.84   0.00              
+trustd                             638    12.20     90.56  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    40744  2.88      87.70  0.00    0.00               0.99    0.00              
+DEAD_TASKS                         -1     19.03     40.97  0.00    0.00               1.98    0.00              
+mds_stores                         571    16.18     50.32  0.00    0.00               0.00    0.00              
+dasd                               380    14.16     67.59  0.99    0.00               0.99    0.00              
+trustd                             414    1.50      90.11  0.00    0.00               0.00    0.00              
+loginwindow                        404    20.47     69.02  0.00    0.00               44.56   0.00              
+spotlightknowledged                1341   10.12     81.34  0.00    0.00               0.00    0.00              
+powermetrics                       64722  9.42      10.57  0.00    0.00               0.99    0.00              
+fseventsd                          331    7.17      23.62  4.95    0.99               24.75   0.00              
+distnoted                          580    5.82      90.27  0.00    0.00               0.00    0.00              
+WhatsApp                           57897  9.75      79.02  0.00    0.00               136.64  0.00              
+logd                               327    7.41      62.99  0.00    0.00               0.00    0.00              
+language_server_macos_arm          57720  6.34      55.63  370.31  23.76              452.49  0.00              
+language_server_macos_arm          57613  5.73      43.13  401.00  5.94               551.50  0.00              
+launchd                            1      3.03      56.78  0.00    0.00               0.00    0.00              
+locationd                          376    3.34      91.54  0.00    0.00               3.96    0.00              
+coreduetd                          28235  3.41      90.89  0.00    0.00               0.00    0.00              
+Antigravity Helper (Renderer)      57609  4.10      89.31  0.00    0.00               0.99    0.00              
+com.apple.CloudDocs.iCloudDriveF   737    3.53      72.59  0.00    0.00               0.00    0.00              
+accountsd                          631    2.66      85.82  0.00    0.00               0.00    0.00              
+UserEventAgent                     582    2.79      78.94  0.00    0.00               2.97    0.00              
+com.apple.DriverKit-AppleBCMWLAN   549    5.01      72.32  0.00    0.00               90.10   0.00              
+secd                               616    2.72      81.91  0.00    0.00               0.00    0.00              
+filecoordinationd                  636    2.61      68.67  0.00    0.00               0.00    0.00              
+adid                               35214  2.17      42.96  0.00    0.00               0.00    0.00              
+Antigravity Helper (Plugin)        57622  3.00      79.42  1.98    0.00               3.96    0.00              
+runningboardd                      407    2.30      81.89  0.00    0.00               1.98    0.00              
+sleep                              64746  6.69      43.54  0.00    0.00               0.00    0.00              
+akd                                754    2.30      67.36  0.00    0.00               0.00    0.00              
+diskarbitrationd                   359    0.56      69.79  0.00    0.00               0.00    0.00              
+apsd                               370    2.12      62.12  0.00    0.00               1.98    0.00              
+corespotlightd                     671    2.10      58.40  0.00    0.00               0.00    0.00              
+Antigravity Helper                 57619  1.84      45.10  8.91    0.00               13.86   0.00              
+Google Chrome Helper               40700  0.67      47.39  0.00    0.00               0.99    0.00              
+Antigravity Helper                 57621  0.99      67.11  0.99    0.00               2.97    0.00              
+mDNSResponder                      515    2.11      69.27  13.86   0.00               21.78   0.00              
+CloudTelemetryService              87202  1.59      67.34  0.00    0.00               0.00    0.00              
+bash                               64478  1.45      19.71  4.95    0.00               4.95    0.00              
+suggestd                           28140  1.17      90.83  0.00    0.00               0.00    0.00              
+spotlightknowledged                53392  1.28      39.19  0.00    0.00               0.00    0.00              
+NotificationCenter                 697    1.37      92.36  0.00    0.00               0.00    0.00              
+powerd                             341    1.29      42.33  0.00    0.00               0.99    0.00              
+PerfPowerServices                  60228  1.06      83.02  0.00    0.00               0.00    0.00              
+natpmpd                            64430  0.62      11.10  259.41  0.00               260.40  0.00              
+usermanagerd                       17928  0.98      57.73  0.00    0.00               0.00    0.00              
+bluetoothd                         393    0.78      75.72  0.00    0.00               0.00    0.00              
+BiomeAgent                         599    0.74      55.03  0.00    0.00               0.00    0.00              
+symptomsd                          490    0.70      65.34  0.00    0.00               0.00    0.00              
+notifyd                            394    0.64      31.81  0.00    0.00               0.00    0.00              
+mdworker_shared                    64739  0.61      47.26  0.00    0.00               0.00    0.00              
+corebrightnessd                    396    0.66      52.26  0.00    0.00               0.00    0.00              
+launchservicesd                    371    0.53      55.45  0.00    0.00               0.00    0.00              
+UserNotificationCenter             4294   0.60      64.55  0.00    0.00               2.97    0.00              
+Notes                              5369   0.75      58.92  0.00    0.00               33.66   0.00              
+cfprefsd                           581    0.32      51.56  0.00    0.00               0.00    0.00              
+biomed                             25801  0.39      68.24  0.00    0.00               0.00    0.00              
+rapportd                           613    0.36      70.80  0.00    0.00               0.00    0.00              
+Electron                           57602  0.44      85.88  0.00    0.00               0.00    0.00              
+contextstored                      366    0.34      64.65  0.00    0.00               0.00    0.00              
+milod                              35751  0.26      78.19  0.00    0.00               0.00    0.00              
+audioclocksyncd                    510    0.34      53.63  0.00    0.00               0.00    0.00              
+callservicesd                      15580  0.34      32.68  0.00    0.00               0.00    0.00              
+nearbyd                            688    0.18      66.66  0.00    0.00               0.00    0.00              
+gamepolicyd                        1044   0.21      63.14  0.00    0.00               0.99    0.00              
+identityservicesd                  660    0.17      63.58  0.00    0.00               0.00    0.00              
+jetpackassetd                      40372  0.19      14.70  0.00    0.00               0.99    0.00              
+sharingd                           717    0.17      80.01  0.00    0.00               0.00    0.00              
+PAH_Extension                      751    0.17      60.62  0.00    0.00               0.00    0.00              
+revisiond                          388    0.16      58.63  0.00    0.00               0.00    0.00              
+UserEventAgent                     329    0.11      21.39  0.00    0.00               0.00    0.00              
+CloudTelemetryService              56017  0.19      18.14  0.00    0.00               0.99    0.00              
+Google Chrome Helper               1421   0.13      86.06  0.00    0.00               0.99    0.00              
+duetexpertd                        28266  0.12      62.97  0.00    0.00               0.00    0.00              
+TV                                 51184  0.09      55.78  0.00    0.00               0.99    0.00              
+airportd                           466    0.10      34.99  0.00    0.00               1.98    0.00              
+SiriNCService                      34287  0.09      63.08  0.00    0.00               1.98    0.00              
+gamecontrollerd                    59569  0.07      35.14  0.00    0.00               0.99    0.00              
+lockoutagent                       619    0.07      37.34  0.00    0.00               0.99    0.00              
+sudo                               64719  0.06      19.61  0.00    0.00               0.00    0.00              
+searchpartyd                       574    0.06      22.83  0.00    0.00               0.99    0.00              
+thermalmonitord                    365    0.06      51.67  0.00    0.00               0.99    0.00              
+vm_stat                            64718  0.05      16.80  0.00    0.00               0.99    0.00              
+cameracaptured                     537    0.04      30.76  0.00    0.00               1.98    0.00              
+Antigravity Helper (Renderer)      57612  0.07      87.70  0.00    0.00               0.99    0.00              
+Antigravity Helper (Plugin)        59496  0.05      61.71  0.99    0.00               1.98    0.00              
+Antigravity Helper (Plugin)        59495  0.05      63.26  0.99    0.00               1.98    0.00              
+Antigravity Helper (Plugin)        59520  0.05      63.31  0.99    0.00               1.98    0.00              
+Google Chrome Helper               1049   0.03      20.88  0.00    0.00               0.99    0.00              
+nsurlsessiond                      417    0.03      27.79  0.00    0.00               0.99    0.00              
+iconservicesagent                  50766  0.03      19.02  0.00    0.00               0.99    0.00              
+ContextStoreAgent                  32867  0.03      38.47  0.00    0.00               0.99    0.00              
+Google Chrome Helper               1422   0.02      24.95  0.00    0.00               0.99    0.00              
+VTDecoderXPCService                55634  0.02      26.40  0.00    0.00               0.99    0.00              
+mDNSResponderHelper                527    0.02      37.97  0.00    0.00               0.99    0.00              
+ALL_TASKS                          -2     9550.17   94.09  1631.75 30.69              6800.30 0.00              
+
+
+*** Sampled system activity (Fri Apr 24 10:34:55 2026 +0530) (1010.50ms elapsed) ***
+
+*** Running tasks ***
+
+Name                               ID     CPU ms/s  User%  Deadlines (<2 ms, 2-5 ms)  Wakeups (Intr, Pkg idle)
+ttas_moderate_bench                64716  7683.60   99.22  0.00    0.00               0.00    0.00              
+Instruments                        55774  147.99    94.44  0.00    0.00               105.89  0.00              
+WindowServer                       401    297.53    59.39  69.27   0.99               332.52  0.00              
+com.apple.dt.instruments.dtsecur   61230  24.54     0.03   0.00    0.00               0.99    0.00              
+WindowManager                      587    56.63     89.50  0.00    0.00               63.34   0.00              
+ControlCenter                      52737  84.60     87.88  0.00    0.00               25.73   0.00              
+kernel_task                        0      128.35    0.00   731.34  0.00               2069.33 0.00              
+sysmond                            36147  34.22     24.49  0.00    0.00               0.00    0.00              
+com.apple.appkit.xpc.openAndSave   55828  33.75     58.24  0.00    0.00               1.98    0.00              
+mds                                356    60.34     36.23  0.00    0.00               7.92    0.00              
+fileproviderd                      641    70.67     73.41  0.00    0.00               3.96    0.00              
+com.apple.appkit.xpc.openAndSave   8182   34.73     59.45  0.00    0.00               2.97    0.00              
+SystemUIServer                     610    26.99     72.27  0.00    0.00               10.89   0.00              
+mds_stores                         571    34.91     52.86  0.00    0.00               0.00    0.00              
+Finder                             611    38.99     70.34  0.00    0.00               39.59   0.00              
+mediaanalysisd                     32902  49.98     93.14  0.00    0.00               0.00    0.00              
+nsurlsessiond                      618    36.82     74.63  0.00    0.00               16.82   0.00              
+Spotlight                          740    33.33     73.42  0.00    0.00               8.91    0.00              
+DEAD_TASKS                         -1     17.51     41.01  0.00    0.00               1.98    0.00              
+tccd                               402    4.74      52.38  0.00    0.00               0.00    0.00              
+Google Chrome                      1039   3.87      75.70  0.00    0.00               10.89   0.00              
+runningboardd                      407    17.92     76.40  0.00    0.00               3.96    0.00              
+Dock                               606    15.80     64.63  0.00    0.00               38.60   0.00              
+cloudd                             87200  19.08     81.78  0.00    0.00               4.95    0.00              
+dasd                               380    14.51     70.05  0.99    0.00               0.99    0.00              
+corespotlightd                     671    10.37     70.22  0.00    0.00               0.00    0.00              
+trustd                             638    8.39      94.63  0.00    0.00               0.00    0.00              
+powermetrics                       64722  8.72      10.86  0.00    0.00               0.99    0.00              
+trustd                             414    1.03      83.28  0.00    0.00               0.99    0.00              
+bird                               28152  8.53      60.81  0.00    0.00               1.98    0.00              
+WhatsApp                           57897  10.70     72.89  0.00    0.00               133.60  0.00              
+logd                               327    7.46      56.58  0.00    0.00               0.00    0.00              
+language_server_macos_arm          57613  6.36      43.36  488.88  7.92               628.42  0.00              
+NotificationCenter                 697    7.43      88.95  0.00    0.00               1.98    0.00              
+com.apple.CloudDocs.iCloudDriveF   737    5.22      73.19  0.00    0.00               0.00    0.00              
+fseventsd                          331    5.11      22.73  1.98    0.99               16.82   0.00              
+language_server_macos_arm          57720  5.31      45.13  410.70  23.75              493.83  0.00              
+com.apple.DriverKit-AppleBCMWLAN   549    6.11      69.24  0.00    0.00               119.75  0.00              
+Google Chrome Helper               40700  1.08      48.11  0.00    0.00               1.98    0.00              
+loginwindow                        404    4.58      69.07  0.00    0.00               8.91    0.00              
+Activity Monitor                   38244  3.79      81.68  0.00    0.00               5.94    0.00              
+Antigravity Helper (Plugin)        57622  3.69      81.99  2.97    0.00               6.93    0.00              
+Antigravity Helper (Renderer)      57609  3.64      88.45  0.00    0.00               2.97    0.00              
+launchd                            1      2.35      55.54  0.00    0.00               0.00    0.00              
+gamepolicyd                        1044   1.77      70.13  0.00    0.00               1.98    0.00              
+filecoordinationd                  636    2.81      64.90  0.00    0.00               0.99    0.00              
+ThemeWidgetControlViewService      61936  0.44      51.49  0.00    0.00               0.99    0.00              
+Electron                           57602  3.07      68.09  2.97    0.00               5.94    0.00              
+sleep                              64750  7.89      44.72  0.00    0.00               0.00    0.00              
+mDNSResponder                      515    3.02      68.80  19.79   0.00               30.68   0.00              
+spotlightknowledged                53392  2.21      41.99  0.00    0.00               0.00    0.00              
+symptomsd                          490    2.24      59.73  0.00    0.00               0.00    0.00              
+WallpaperAgent                     634    1.98      75.39  0.00    0.00               0.00    0.00              
+cfprefsd                           403    1.74      37.57  0.00    0.00               0.00    0.00              
+Antigravity Helper                 57619  2.11      49.13  8.91    0.99               17.81   0.00              
+launchservicesd                    371    1.15      54.97  0.00    0.00               0.00    0.00              
+storeuid                           57872  0.66      36.38  0.00    0.00               0.00    0.00              
+bash                               64478  1.38      18.64  5.94    0.00               5.94    0.00              
+chronod                            673    0.24      64.37  0.00    0.00               0.00    0.00              
+QuickLookUIService                 55829  0.23      58.48  0.00    0.00               0.99    0.00              
+Keychain Circle Notification       51128  0.33      52.16  0.00    0.00               0.00    0.00              
+accountsd                          631    0.81      88.80  0.00    0.00               0.00    0.00              
+nbagent                            52058  0.67      42.93  0.00    0.00               0.00    0.00              
+natpmpd                            64430  0.67      10.92  190.01  0.00               191.00  0.00              
+Notes                              5369   1.54      65.39  0.00    0.00               40.58   0.00              
+intelligencecontextd               53880  0.28      64.04  0.00    0.00               0.00    0.00              
+Antigravity Helper                 57621  1.00      52.55  2.97    0.00               6.93    0.00              
+akd                                754    0.88      66.15  0.00    0.00               0.00    0.00              
+powerd                             341    0.92      43.09  0.00    0.00               0.00    0.00              
+CloudTelemetryService              87202  0.88      65.31  0.00    0.00               0.00    0.00              
+Google Chrome Helper               1422   0.53      63.66  0.00    0.00               0.99    0.00              
+Preview                            61611  0.94      49.82  0.00    0.00               0.99    0.00              
+adid                               35214  0.70      45.60  0.00    0.00               0.00    0.00              
+usermanagerd                       17928  0.82      57.33  0.00    0.00               0.99    0.00              
+contextstored                      366    0.70      59.86  0.00    0.00               0.00    0.00              
+bluetoothd                         393    0.73      75.52  0.00    0.00               0.00    0.00              
+suggestd                           28140  0.74      74.06  0.00    0.00               0.99    0.00              
+analyticsd                         420    0.72      50.27  0.00    0.00               0.00    0.00              
+TV                                 51184  0.85      60.94  0.00    0.00               1.98    0.00              
+WiFiAgent                          744    0.74      37.90  0.00    0.00               0.00    0.00              
+notifyd                            394    0.71      37.68  0.00    0.00               0.00    0.00              
+Music                              34319  0.68      64.22  0.00    0.00               0.99    0.00              
+corebrightnessd                    396    0.63      52.80  0.00    0.00               0.00    0.00              
+LinkedNotesUIService               3475   0.39      53.87  0.00    0.00               0.00    0.00              
+UserNotificationCenter             4294   0.55      60.39  0.00    0.00               1.98    0.00              
+mdworker_shared                    64740  0.51      51.10  0.00    0.00               0.00    0.00              
+Terminal                           52316  0.62      66.27  0.00    0.00               0.99    0.00              
+TextInputMenuAgent                 722    0.56      64.12  0.00    0.00               0.99    0.00              
+SiriNCService                      34287  0.56      70.04  0.00    0.00               0.99    0.00              
+ShortcutsViewService               35355  0.57      53.97  0.00    0.00               0.99    0.00              
+PAH_Extension                      751    0.56      60.25  0.00    0.00               0.99    0.00              
+BackgroundTaskManagementAgent      52447  0.51      44.36  0.00    0.00               0.00    0.00              
+SoftwareUpdateNotificationManage   33103  0.58      52.82  0.00    0.00               0.00    0.00              
+CoreLocationAgent                  25723  0.45      57.99  0.00    0.00               0.99    0.00              
+AppSSOAgent                        35371  0.47      57.15  0.00    0.00               0.99    0.00              
+GamePolicyAgent                    57874  0.43      51.12  0.00    0.00               0.00    0.00              
+AutoFillPanelService               43653  0.52      54.81  0.00    0.00               0.99    0.00              
+com.apple.dock.extra               701    0.40      51.69  0.00    0.00               0.99    0.00              
+sharingd                           717    0.44      66.92  0.00    0.00               0.99    0.00              
+CoreServicesUIAgent                51537  0.39      65.41  0.00    0.00               0.99    0.00              
+milod                              35751  0.31      73.38  0.00    0.00               0.99    0.00              
+Siri                               34266  0.43      63.60  0.00    0.00               0.99    0.00              
+distnoted                          580    0.35      30.39  0.00    0.00               0.00    0.00              
+AccessibilityUIServer              620    0.44      62.92  0.00    0.00               0.99    0.00              
+com.apple.CoreSimulator.CoreSimu   55162  0.40      51.18  0.00    0.00               0.00    0.00              
+PowerChime                         1535   0.40      55.74  0.00    0.00               0.00    0.00              
+LookupViewService                  49845  0.35      61.30  0.00    0.00               0.99    0.00              
+QuickLookUIService                 8183   0.34      61.86  0.00    0.00               1.98    0.00              
+ThemeWidgetControlViewService      62769  0.36      62.21  0.00    0.00               0.99    0.00              
+audioclocksyncd                    510    0.37      54.71  0.00    0.00               0.00    0.00              
+CursorUIViewService                750    0.39      62.29  0.00    0.00               0.00    0.00              
+Antigravity Helper (Plugin)        57618  0.37      61.33  0.00    0.00               0.00    0.00              
+SimulatorTrampoline                55167  0.36      52.99  0.00    0.00               0.00    0.00              
+QuickLookUIService                 61616  0.31      58.66  0.00    0.00               0.99    0.00              
+nearbyd                            688    0.26      56.84  0.00    0.00               0.99    0.00              
+ThemeWidgetControlViewService      59076  0.35      60.58  0.00    0.00               0.99    0.00              
+talagentd                          605    0.33      57.82  0.00    0.00               0.00    0.00              
+universalaccessd                   592    0.27      55.29  0.00    0.00               0.99    0.00              
+AirPlayUIAgent                     719    0.35      53.50  0.00    0.00               0.00    0.00              
+ShareSheetUI                       36281  0.36      64.52  0.00    0.00               0.99    0.00              
+syspolicyd                         498    0.35      57.11  0.00    0.00               0.99    0.00              
+coreautha                          844    0.33      62.58  0.00    0.00               0.00    0.00              
+spotlightknowledged                1341   0.28      64.75  0.00    0.00               0.00    0.00              
+com.apple.SafariPlatformSupport.   57623  0.29      63.21  0.00    0.00               0.99    0.00              
+com.apple.appkit.xpc.openAndSave   61615  0.30      63.78  0.00    0.00               0.99    0.00              
+com.apple.SafariPlatformSupport.   8189   0.27      66.09  0.00    0.00               0.99    0.00              
+Google Chrome Helper (Renderer)    40744  0.31      70.25  0.00    0.00               2.97    0.00              
+ThemeWidgetControlViewService      56775  0.31      60.12  0.00    0.00               0.99    0.00              
+QLPreviewGenerationExtension       19629  0.31      62.19  0.00    0.00               0.99    0.00              
+com.apple.SafariPlatformSupport.   16362  0.30      64.12  0.00    0.00               0.99    0.00              
+com.apple.SafariPlatformSupport.   59135  0.31      65.31  0.00    0.00               0.99    0.00              
+airportd                           466    0.27      55.15  0.00    0.00               1.98    0.00              
+revisiond                          388    0.25      45.52  0.00    0.00               0.99    0.00              
+com.apple.SafariPlatformSupport.   1066   0.30      65.54  0.00    0.00               0.99    0.00              
+coreauthd                          573    0.21      12.15  0.00    0.00               0.99    0.00              
+rapportd                           613    0.24      64.66  0.00    0.00               0.00    0.00              
+PerfPowerServices                  60228  0.26      63.25  0.00    0.00               0.00    0.00              
+nsattributedstringagent            52196  0.17      56.38  0.00    0.00               0.99    0.00              
+callservicesd                      15580  0.26      28.94  0.00    0.00               0.00    0.00              
+photoanalysisd                     32908  0.21      17.58  0.00    0.00               0.99    0.00              
+inputanalyticsd                    41284  0.11      10.72  0.00    0.00               0.99    0.00              
+identityservicesd                  660    0.12      57.31  0.00    0.00               0.99    0.00              
+wifip2pd                           27008  0.11      34.85  0.00    0.00               0.99    0.00              
+ContainerMetadataExtractor         35692  0.11      10.54  0.00    0.00               0.99    0.00              
+duetexpertd                        28266  0.14      55.84  0.00    0.00               0.00    0.00              
+com.apple.geod                     43044  0.11      9.83   0.00    0.00               0.99    0.00              
+XProtectPluginService              51902  0.11      17.87  0.00    0.00               0.99    0.00              
+XProtectPluginService              51921  0.11      18.71  0.00    0.00               0.99    0.00              
+cdpd                               35749  0.10      11.77  0.00    0.00               0.99    0.00              
+CloudTelemetryService              55830  0.11      11.78  0.00    0.00               0.99    0.00              
+CloudTelemetryService              60360  0.09      11.18  0.00    0.00               0.99    0.00              
+Google Chrome Helper (Renderer)    64679  0.11      25.24  0.00    0.00               0.99    0.00              
+swtransparencyd                    60354  0.10      9.89   0.00    0.00               0.99    0.00              
+Google Chrome Helper (Renderer)    57491  0.17      76.41  0.00    0.00               1.98    0.00              
+diagnostics_agent                  721    0.09      11.57  0.00    0.00               0.99    0.00              
+replicatord                        35698  0.09      11.50  0.00    0.00               0.99    0.00              
+ScreenTimeAgent                    635    0.09      13.00  0.00    0.00               0.99    0.00              
+backupd-helper                     51400  0.08      11.45  0.00    0.00               0.99    0.00              
+mobileassetd                       50742  0.08      12.27  0.00    0.00               0.99    0.00              
+donotdisturbd                      35312  0.09      11.50  0.00    0.00               0.99    0.00              
+managedappdistributionagent        4179   0.08      11.20  0.00    0.00               0.99    0.00              
+thermalmonitord                    365    0.10      45.59  0.00    0.00               1.98    0.00              
+com.apple.CodeSigningHelper        51129  0.08      19.42  0.00    0.00               0.99    0.00              
+AppPredictionIntentsHelperServic   35686  0.08      12.28  0.00    0.00               0.99    0.00              
+CloudTelemetryService              60359  0.08      13.08  0.00    0.00               0.99    0.00              
+modelmanagerd                      518    0.07      12.84  0.00    0.00               0.99    0.00              
+passd                              33133  0.08      13.47  0.00    0.00               0.99    0.00              
+extensionkitservice                41285  0.07      9.92   0.00    0.00               0.99    0.00              
+ContextService                     64280  0.09      25.05  0.00    0.00               0.99    0.00              
+promotedcontentd                   51908  0.07      12.09  0.00    0.00               0.99    0.00              
+lockoutagent                       619    0.06      36.81  0.00    0.00               0.99    0.00              
+dataaccessd                        35207  0.06      12.27  0.00    0.00               0.99    0.00              
+lskdd                              34588  0.07      19.38  0.00    0.00               1.98    0.00              
+com.apple.geod                     28066  0.06      11.95  0.00    0.00               0.99    0.00              
+Google Chrome Helper (Renderer)    57506  0.04      31.02  0.00    0.00               0.99    0.00              
+CloudTelemetryService              60355  0.06      12.26  0.00    0.00               0.99    0.00              
+mapspushd                          35797  0.06      13.40  0.00    0.00               0.99    0.00              
+sudo                               64719  0.07      21.69  0.00    0.00               0.00    0.00              
+postersyncd                        42724  0.06      13.19  0.00    0.00               0.99    0.00              
+mlhostd                            41169  0.06      13.37  0.00    0.00               0.99    0.00              
+Managed Background Assets Helper   64221  0.07      20.23  0.00    0.00               0.99    0.00              
+transparencyd                      35382  0.06      13.45  0.00    0.00               0.99    0.00              
+frauddefensed                      60332  0.05      12.47  0.00    0.00               0.99    0.00              
+Google Chrome Helper (Renderer)    59090  0.09      64.19  0.00    0.00               2.97    0.00              
+SubmitDiagInfo                     948    0.05      13.98  0.00    0.00               0.99    0.00              
+amsengagementd                     51277  0.05      12.42  0.00    0.00               0.99    0.00              
+RemoteManagementAgent              57981  0.06      12.86  0.00    0.00               0.99    0.00              
+homed                              734    0.05      18.08  0.00    0.00               0.99    0.00              
+EscrowSecurityAlert                37013  0.05      12.53  0.00    0.00               0.99    0.00              
+com.apple.geod                     35269  0.05      12.11  0.00    0.00               0.99    0.00              
+amsaccountsd                       35309  0.05      14.91  0.00    0.00               0.99    0.00              
+cameracaptured                     537    0.05      29.51  0.00    0.00               1.98    0.00              
+cloudphotod                        52076  0.05      12.23  0.00    0.00               0.99    0.00              
+countryd                           51471  0.05      17.11  0.00    0.00               0.99    0.00              
+opendirectoryd                     368    0.05      36.76  0.00    0.00               0.99    0.00              
+FeatureAccessAgent                 52547  0.05      14.62  0.00    0.00               0.99    0.00              
+authd                              497    0.06      31.92  0.00    0.00               0.99    0.00              
+searchpartyd                       574    0.05      17.76  0.00    0.00               0.99    0.00              
+contactsd                          35210  0.05      14.08  0.00    0.00               0.99    0.00              
+nsurlsessiond                      417    0.05      39.92  0.00    0.00               0.99    0.00              
+routined                           27054  0.05      18.77  0.00    0.00               0.99    0.00              
+AMPLibraryAgent                    49254  0.05      13.66  0.00    0.00               0.99    0.00              
+adprivacyd                         37188  0.05      15.21  0.00    0.00               0.99    0.00              
+parsecd                            37014  0.05      15.48  0.00    0.00               0.99    0.00              
+geoanalyticsd                      50904  0.05      13.07  0.00    0.00               0.99    0.00              
+nesessionmanager                   50941  0.05      12.91  0.00    0.00               0.99    0.00              
+mobileactivationd                  51154  0.05      13.27  0.00    0.00               0.99    0.00              
+seserviced                         60682  0.05      14.15  0.00    0.00               0.99    0.00              
+com.apple.audio.SandboxHelper      62749  0.04      16.63  0.00    0.00               0.99    0.00              
+com.apple.geod                     35262  0.05      14.80  0.00    0.00               0.99    0.00              
+followupd                          51432  0.04      14.75  0.00    0.00               0.99    0.00              
+siriinferenced                     35481  0.04      14.44  0.00    0.00               0.99    0.00              
+IMAutomaticHistoryDeletionAgent    1759   0.04      18.97  0.00    0.00               0.99    0.00              
+managedcorespotlightd              60873  0.04      15.50  0.00    0.00               0.99    0.00              
+locationd                          376    0.05      54.08  0.00    0.00               0.99    0.00              
+homeeventsd                        58104  0.04      14.73  0.00    0.00               0.99    0.00              
+cfprefsd                           52046  0.04      14.30  0.00    0.00               0.99    0.00              
+XProtectBridgeService              59811  0.04      18.63  0.00    0.00               0.99    0.00              
+trustd                             59994  0.04      15.31  0.00    0.00               0.99    0.00              
+cfprefsd                           52045  0.04      13.37  0.00    0.00               0.99    0.00              
+localizationswitcherd              51430  0.04      22.36  0.00    0.00               0.99    0.00              
+cloudd                             56014  0.04      14.74  0.00    0.00               0.99    0.00              
+VTDecoderXPCService                51209  0.04      14.79  0.00    0.00               0.99    0.00              
+ciphermld                          56256  0.04      15.45  0.00    0.00               0.99    0.00              
+networkserviceproxy                28121  0.04      14.73  0.00    0.00               0.99    0.00              
+ModelCatalogAgent                  52140  0.04      18.44  0.00    0.00               0.99    0.00              
+wifianalyticsd                     546    0.04      15.15  0.00    0.00               0.99    0.00              
+privatecloudcomputed               52086  0.04      17.87  0.00    0.00               0.99    0.00              
+Google Chrome Helper               1053   0.06      64.37  0.00    0.00               0.99    0.00              
+extensionkitservice                51654  0.05      31.26  0.00    0.00               0.99    0.00              
+axassetsd                          51190  0.04      15.14  0.00    0.00               0.99    0.00              
+modelcatalogd                      52087  0.04      13.76  0.00    0.00               0.99    0.00              
+extensionkitservice                51159  0.05      32.34  0.00    0.00               0.99    0.00              
+remotemanagementd                  57982  0.04      16.03  0.00    0.00               0.99    0.00              
+com.apple.sbd                      37015  0.04      15.69  0.00    0.00               0.99    0.00              
+intelligentroutingd                30622  0.04      20.70  0.00    0.00               0.99    0.00              
+mapssyncd                          50845  0.04      15.48  0.00    0.00               0.99    0.00              
+cfprefsd                           52039  0.04      13.64  0.00    0.00               0.99    0.00              
+MTLCompilerService                 64556  0.04      30.95  0.00    0.00               0.99    0.00              
+storekitagent                      56800  0.04      15.09  0.00    0.00               0.99    0.00              
+EAUpdaterService                   52169  0.03      14.52  0.00    0.00               0.99    0.00              
+ManagedSettingsSubscriber          58006  0.04      20.59  0.00    0.00               0.99    0.00              
+powerdatad                         52127  0.04      15.42  0.00    0.00               0.99    0.00              
+cfprefsd                           52047  0.04      13.24  0.00    0.00               0.99    0.00              
+UsageTrackingAgent                 840    0.04      14.43  0.00    0.00               0.99    0.00              
+mdworker_shared                    64688  0.04      28.78  0.00    0.00               0.99    0.00              
+MTLCompilerService                 64557  0.04      31.74  0.00    0.00               0.99    0.00              
+assetsubscriptiond                 56562  0.04      18.47  0.00    0.00               0.99    0.00              
+bootpd                             64442  0.03      22.02  0.00    0.00               0.99    0.00              
+vm_stat                            64718  0.06      18.56  0.00    0.00               0.99    0.00              
+MTLCompilerService                 57615  0.03      21.02  0.00    0.00               0.99    0.00              
+XprotectService                    52349  0.04      22.74  0.00    0.00               0.99    0.00              
+PlugInLibraryService               60974  0.04      16.92  0.00    0.00               0.99    0.00              
+sharedfilelistd                    640    0.04      40.71  0.00    0.00               0.99    0.00              
+commerce                           774    0.03      17.78  0.00    0.00               0.99    0.00              
+ViewBridgeAuxiliary                663    0.04      24.04  0.00    0.00               0.99    0.00              
+pkd                                50758  0.03      14.45  0.00    0.00               0.99    0.00              
+media-indexer                      43101  0.03      16.45  0.00    0.00               0.99    0.00              
+cfprefsd                           52022  0.04      18.61  0.00    0.00               0.99    0.00              
+deleted                            51224  0.03      17.70  0.00    0.00               0.99    0.00              
+mobilerepaird                      64402  0.03      14.45  0.00    0.00               0.99    0.00              
+mscamerad-xpc                      61613  0.03      23.82  0.00    0.00               0.99    0.00              
+com.apple.dt.instruments.dtsecur   55826  0.03      20.41  0.00    0.00               0.99    0.00              
+InternetSharing                    51014  0.04      28.75  0.00    0.00               0.99    0.00              
+translationd                       61598  0.03      16.97  0.00    0.00               0.99    0.00              
+tzd                                64450  0.03      21.12  0.00    0.00               0.99    0.00              
+intents_helper                     58408  0.04      21.01  0.00    0.00               0.99    0.00              
+DiskUnmountWatcher                 52482  0.03      15.42  0.00    0.00               0.99    0.00              
+CVMServer                          6080   0.03      22.17  0.00    0.00               0.99    0.00              
+PasscodeSettingsSubscriber         57996  0.03      23.05  0.00    0.00               0.99    0.00              
+ReportCrash                        53385  0.03      16.81  0.00    0.00               0.99    0.00              
+mdworker_shared                    64687  0.03      17.78  0.00    0.00               0.99    0.00              
+keychainsharingmessagingd          35754  0.03      22.43  0.00    0.00               0.99    0.00              
+wifivelocityd                      2797   0.03      18.93  0.00    0.00               0.99    0.00              
+com.apple.geod                     35268  0.03      17.11  0.00    0.00               0.99    0.00              
+pbs                                51316  0.03      18.53  0.00    0.00               0.99    0.00              
+mmaintenanced                      55400  0.03      17.43  0.00    0.00               0.99    0.00              
+ReportMemoryException              64558  0.04      27.71  0.00    0.00               0.99    0.00              
+swcd                               51157  0.03      23.64  0.00    0.00               0.99    0.00              
+triald                             35255  0.03      17.18  0.00    0.00               0.99    0.00              
+mDNSResponderHelper                527    0.03      32.45  0.00    0.00               1.98    0.00              
+managedappdistributiond            1015   0.03      18.72  0.00    0.00               0.99    0.00              
+appstoreagent                      35768  0.03      18.70  0.00    0.00               0.99    0.00              
+CSExattrCryptoService              61588  0.03      26.90  0.00    0.00               0.99    0.00              
+seputil                            51223  0.03      22.24  0.00    0.00               0.99    0.00              
+amsondevicestoraged                36922  0.03      19.19  0.00    0.00               0.99    0.00              
+Google Chrome Helper (Renderer)    34070  0.04      44.65  0.00    0.00               1.98    0.00              
+UARPAssetManagerServiceMobileAss   63062  0.03      22.64  0.00    0.00               0.99    0.00              
+eligibilityd                       426    0.03      18.08  0.00    0.00               0.99    0.00              
+assessmentagent                    59567  0.03      22.43  0.00    0.00               0.99    0.00              
+findmybeaconingd                   35624  0.03      21.52  0.00    0.00               0.99    0.00              
+fontd                              656    0.03      25.51  0.00    0.00               0.99    0.00              
+maild                              59564  0.04      40.19  0.00    0.00               1.98    0.00              
+SAExtensionOrchestrator            52250  0.03      24.38  0.00    0.00               0.99    0.00              
+TrialArchivingService              43108  0.03      24.16  0.00    0.00               0.99    0.00              
+VTEncoderXPCService                59107  0.03      26.88  0.00    0.00               0.99    0.00              
+UIKitSystem                        695    0.04      56.06  0.00    0.00               0.99    0.00              
+CategoriesService                  64278  0.03      17.48  0.00    0.00               0.99    0.00              
+softwareupdated                    41287  0.03      17.92  0.00    0.00               0.99    0.00              
+LegacyProfilesSubscriber           57993  0.03      21.92  0.00    0.00               0.99    0.00              
+AssetCache                         63359  0.03      19.54  0.00    0.00               0.99    0.00              
+recentsd                           51401  0.03      19.86  0.00    0.00               0.99    0.00              
+ScopedBookmarkAgent                51620  0.03      25.83  0.00    0.00               0.99    0.00              
+Google Chrome Helper (Renderer)    16750  0.03      30.77  0.00    0.00               0.99    0.00              
+Google Chrome Helper (Renderer)    16762  0.04      40.64  0.00    0.00               0.99    0.00              
+appstorecomponentsd                36289  0.03      21.31  0.00    0.00               0.99    0.00              
+mbuseragent                        8956   0.03      22.54  0.00    0.00               0.99    0.00              
+timed                              372    0.03      28.72  0.00    0.00               0.99    0.00              
+Antigravity Helper (Plugin)        59496  0.03      19.94  0.00    0.00               0.99    0.00              
+tailspind                          61304  0.03      19.90  0.00    0.00               0.99    0.00              
+securityd_system                   35244  0.03      26.04  0.00    0.00               0.99    0.00              
+com.apple.ColorSyncXPCAgent        60991  0.03      18.14  0.00    0.00               0.99    0.00              
+TrustedPeersHelper                 41913  0.03      18.85  0.00    0.00               0.99    0.00              
+knowledge-agent                    95888  0.03      27.20  0.00    0.00               0.99    0.00              
+liquiddetectiond                   51852  0.03      17.64  0.00    0.00               0.99    0.00              
+intents_helper                     51130  0.03      21.17  0.00    0.00               0.99    0.00              
+PowerUIAgent                       59655  0.03      27.86  0.00    0.00               0.99    0.00              
+Google Chrome Helper (Renderer)    16763  0.03      44.63  0.00    0.00               0.99    0.00              
+VTEncoderXPCService                59400  0.03      23.89  0.00    0.00               0.99    0.00              
+Google Chrome Helper (Renderer)    64423  0.03      42.89  0.00    0.00               0.99    0.00              
+trustdFileHelper                   59995  0.03      19.02  0.00    0.00               0.99    0.00              
+mdworker_shared                    64686  0.03      21.60  0.00    0.00               0.99    0.00              
+CategoriesService                  60972  0.03      19.02  0.00    0.00               0.99    0.00              
+dmd                                60971  0.03      31.68  0.00    0.00               0.99    0.00              
+MTLCompilerService                 59103  0.02      23.04  0.00    0.00               0.99    0.00              
+Antigravity Helper (GPU)           57606  0.02      21.11  0.00    0.00               0.99    0.00              
+logd_helper                        35297  0.03      24.75  0.00    0.00               0.99    0.00              
+com.apple.hiservices-xpcservice    35194  0.03      25.47  0.00    0.00               0.99    0.00              
+CoreDeviceService                  55161  0.03      23.34  0.00    0.00               0.99    0.00              
+dhcp6d                             51020  0.03      22.60  0.00    0.00               0.99    0.00              
+containermanagerd                  597    0.03      28.32  0.00    0.00               0.99    0.00              
+AMPDeviceDiscoveryAgent            644    0.03      26.43  0.00    0.00               0.99    0.00              
+ManagementTestSubscriber           58002  0.02      24.38  0.00    0.00               0.99    0.00              
+mdworker_shared                    64457  0.03      31.29  0.00    0.00               0.99    0.00              
+mdworker_shared                    64447  0.03      33.06  0.00    0.00               0.99    0.00              
+businessservicesd                  59565  0.03      21.57  0.00    0.00               0.99    0.00              
+xpcroleaccountd                    55170  0.03      21.23  0.00    0.00               0.99    0.00              
+ManagedAppsSubscriber              58000  0.03      28.71  0.00    0.00               0.99    0.00              
+keyboardservicesd                  51126  0.02      21.18  0.00    0.00               0.99    0.00              
+ctkahp                             756    0.03      23.74  0.00    0.00               0.99    0.00              
+mdworker_shared                    64555  0.02      35.71  0.00    0.00               0.99    0.00              
+Antigravity Helper                 57620  0.03      38.23  0.00    0.00               0.99    0.00              
+Antigravity Helper (Plugin)        59520  0.03      21.39  0.00    0.00               0.99    0.00              
+AssetCacheLocatorService           56018  0.02      19.20  0.00    0.00               0.99    0.00              
+Google Chrome Helper (Renderer)    43397  0.03      43.41  0.00    0.00               0.99    0.00              
+UARPUpdaterServiceUSBPD            51853  0.03      28.65  0.00    0.00               0.99    0.00              
+XProtect                           51919  0.03      20.92  0.00    0.00               0.99    0.00              
+AssetCacheTetheratorService        63360  0.03      18.82  0.00    0.00               0.99    0.00              
+ContextService                     51657  0.03      21.73  0.00    0.00               0.99    0.00              
+AccountSubscriber                  57998  0.02      28.93  0.00    0.00               0.99    0.00              
+CGPDFService                       63626  0.02      21.82  0.00    0.00               0.99    0.00              
+com.apple.accessibility.mediaacc   52195  0.03      20.42  0.00    0.00               0.99    0.00              
+contactsdonationagent              43034  0.03      20.57  0.00    0.00               0.99    0.00              
+naturallanguaged                   61604  0.02      22.03  0.00    0.00               0.99    0.00              
+com.apple.audio.Core-Audio-Drive   500    0.02      19.93  0.00    0.00               0.99    0.00              
+usernotificationsd                 624    0.03      21.22  0.00    0.00               0.99    0.00              
+cfprefsd                           52038  0.02      21.36  0.00    0.00               0.99    0.00              
+netbiosd                           64444  0.02      25.63  0.00    0.00               0.99    0.00              
+osanalyticshelper                  51640  0.02      23.26  0.00    0.00               0.99    0.00              
+suhelperd                          534    0.02      21.03  0.00    0.00               0.99    0.00              
+secinitd                           41101  0.03      20.71  0.00    0.00               0.99    0.00              
+ASConfigurationSubscriber          58004  0.02      30.96  0.00    0.00               0.99    0.00              
+com.apple.siri.embeddedspeech      57601  0.03      24.06  0.00    0.00               0.99    0.00              
+assistant_service                  49344  0.02      30.77  0.00    0.00               0.99    0.00              
+nsattributedstringagent            52190  0.03      23.41  0.00    0.00               0.99    0.00              
+tipsd                              1405   0.02      23.54  0.00    0.00               0.99    0.00              
+Antigravity Helper (Renderer)      57612  0.03      36.81  0.00    0.00               0.99    0.00              
+Antigravity Helper                 57607  0.03      45.08  0.00    0.00               0.99    0.00              
+iconservicesd                      51658  0.02      19.14  0.00    0.00               0.99    0.00              
+findmylocateagent                  52138  0.02      23.26  0.00    0.00               0.99    0.00              
+IFTelemetrySELFIngestor            52253  0.02      21.90  0.00    0.00               0.99    0.00              
+deleted_helper                     51629  0.02      19.11  0.00    0.00               0.99    0.00              
+smd                                35663  0.02      21.38  0.00    0.00               0.99    0.00              
+Antigravity Helper (Plugin)        59495  0.02      22.76  0.00    0.00               0.99    0.00              
+liveactivitiesd                    35697  0.02      19.58  0.00    0.00               0.99    0.00              
+AppleSpell                         34511  0.03      26.15  0.00    0.00               0.99    0.00              
+PlugInLibraryService               61612  0.04      16.76  0.00    0.00               0.99    0.00              
+com.apple.Safari.SafeBrowsing.Se   51893  0.02      23.12  0.00    0.00               0.99    0.00              
+accessoryupdaterd                  51851  0.02      21.99  0.00    0.00               0.99    0.00              
+avatarsd                           60353  0.02      25.00  0.00    0.00               0.99    0.00              
+CrashReporterSupportHelper         949    0.03      21.42  0.00    0.00               0.99    0.00              
+contentlinkingd                    33750  0.02      20.99  0.00    0.00               0.99    0.00              
+com.apple.audio.SandboxHelper      59108  0.02      19.90  0.00    0.00               0.99    0.00              
+CMFSyncAgent                       690    0.02      23.98  0.00    0.00               0.99    0.00              
+audiomxd                           501    0.02      19.82  0.00    0.00               0.99    0.00              
+ctkd                               747    0.02      22.16  0.00    0.00               0.99    0.00              
+mdworker_shared                    64456  0.03      36.22  0.00    0.00               0.99    0.00              
+communicationtrustd                54234  0.02      25.74  0.00    0.00               0.99    0.00              
+DPSubmissionService                55427  0.02      24.12  0.00    0.00               0.99    0.00              
+ctkahp                             726    0.02      22.55  0.00    0.00               0.99    0.00              
+cfprefsd                           52037  0.02      21.12  0.00    0.00               0.99    0.00              
+com.apple.CloudPhotosConfigurati   43123  0.02      22.08  0.00    0.00               0.99    0.00              
+assistant_cdmd                     60874  0.02      22.98  0.00    0.00               0.99    0.00              
+colorsyncd                         60977  0.02      22.22  0.00    0.00               0.99    0.00              
+taskgated                          19822  0.02      20.93  0.00    0.00               0.99    0.00              
+XProtectUpdateService              58231  0.02      21.18  0.00    0.00               0.99    0.00              
+avconferenced                      791    0.02      24.59  0.00    0.00               0.99    0.00              
+uarpassetmanagerd                  63061  0.02      21.03  0.00    0.00               0.99    0.00              
+usernoted                          622    0.02      23.71  0.00    0.00               0.99    0.00              
+hidd                               61321  0.02      20.79  0.00    0.00               0.99    0.00              
+BiomeSELFIngestor                  52255  0.02      22.05  0.00    0.00               0.99    0.00              
+ReportSystemMemory                 53386  0.02      22.20  0.00    0.00               0.99    0.00              
+csnameddatad                       60599  0.02      22.07  0.00    0.00               0.99    0.00              
+kernelmanagerd                     358    0.02      24.69  0.00    0.00               0.99    0.00              
+aned                               19574  0.02      23.95  0.00    0.00               0.99    0.00              
+symptomsd-diag                     51865  0.02      24.29  0.00    0.00               0.99    0.00              
+GMSSELFIngestor                    52252  0.02      23.68  0.00    0.00               0.99    0.00              
+spindump                           51118  0.02      32.85  0.00    0.00               0.99    0.00              
+authtrampoline                     59419  0.02      21.11  0.00    0.00               0.99    0.00              
+generativeexperiencesd             36962  0.02      33.33  0.00    0.00               0.99    0.00              
+dprivacyd                          60138  0.02      23.41  0.00    0.00               0.99    0.00              
+intelligenceplatformd              51896  0.02      24.52  0.00    0.00               0.99    0.00              
+SafariLaunchAgent                  60852  0.02      23.61  0.00    0.00               0.99    0.00              
+familycircled                      694    0.02      22.45  0.00    0.00               0.99    0.00              
+MTLCompilerService                 51611  0.02      26.87  0.00    0.00               0.99    0.00              
+ScreenSharingSubscriber            57989  0.02      28.34  0.00    0.00               0.99    0.00              
+imagent                            720    0.02      31.08  0.00    0.00               0.99    0.00              
+PlugInLibraryService               53523  0.02      21.04  0.00    0.00               0.99    0.00              
+com.apple.cmio.videodriverkithos   535    0.02      28.52  0.00    0.00               0.99    0.00              
+IMTransferAgent                    59775  0.02      32.83  0.00    0.00               0.99    0.00              
+Antigravity Helper                 57617  0.02      41.82  0.00    0.00               0.99    0.00              
+AuthenticationServicesAgent        35753  0.03      18.94  0.00    0.00               0.99    0.00              
+apfsd                              419    0.02      21.21  0.00    0.00               0.99    0.00              
+PasscodeSettingsSubscriber         57995  0.02      27.31  0.00    0.00               0.99    0.00              
+mdbulkimport                       913    0.02      22.06  0.00    0.00               0.99    0.00              
+XProtect                           51900  0.02      21.36  0.00    0.00               0.99    0.00              
+extensionkitservice                55632  0.02      24.22  0.00    0.00               0.99    0.00              
+diskarbitrationd                   359    0.02      31.61  0.00    0.00               0.99    0.00              
+Google Chrome Helper (Renderer)    16455  0.03      47.17  0.00    0.00               0.99    0.00              
+CSExattrCryptoService              54804  0.02      28.42  0.00    0.00               0.99    0.00              
+mediaremoteagent                   792    0.02      22.68  0.00    0.00               0.99    0.00              
+backupd                            87392  0.02      23.22  0.00    0.00               0.99    0.00              
+Google Chrome Helper               1421   0.02      43.92  0.00    0.00               0.99    0.00              
+StatusKitAgent                     702    0.02      30.27  0.00    0.00               0.99    0.00              
+SoftwareUpdateSubscriber           57999  0.02      25.70  0.00    0.00               0.99    0.00              
+corespeechd                        705    0.02      25.29  0.00    0.00               0.99    0.00              
+mediaanalysisd-access              52134  0.02      34.70  0.00    0.00               0.99    0.00              
+imklaunchagent                     710    0.02      31.26  0.00    0.00               0.99    0.00              
+linkd                              35607  0.02      34.67  0.00    0.00               0.99    0.00              
+IFTranscriptSELFIngestor           52254  0.02      25.72  0.00    0.00               0.99    0.00              
+calaccessd                         35208  0.02      26.97  0.00    0.00               0.99    0.00              
+trustd                             51486  0.02      20.59  0.00    0.00               0.99    0.00              
+iCloudNotificationAgent            40429  0.02      28.57  0.00    0.00               0.99    0.00              
+AudioComponentRegistrar            51191  0.02      29.93  0.00    0.00               0.99    0.00              
+coresymbolicationd                 52357  0.02      23.76  0.00    0.00               0.99    0.00              
+lsd                                415    0.02      19.07  0.00    0.00               0.99    0.00              
+coreauthd                          741    0.02      23.29  0.00    0.00               0.99    0.00              
+peopled                            1466   0.02      33.83  0.00    0.00               0.99    0.00              
+feedbackd                          59562  0.02      25.29  0.00    0.00               0.99    0.00              
+mdwrite                            1502   0.02      22.67  0.00    0.00               0.99    0.00              
+SetStoreUpdateService              51405  0.02      24.90  0.00    0.00               0.99    0.00              
+systemstatusd                      28119  0.02      33.53  0.00    0.00               0.99    0.00              
+findmydevice-user-agent            48461  0.02      23.22  0.00    0.00               0.99    0.00              
+UserEventAgent                     329    0.02      25.70  0.00    0.00               0.99    0.00              
+colorsync.useragent                60990  0.02      20.63  0.00    0.00               0.99    0.00              
+metrickitd                         60227  0.02      22.76  0.00    0.00               0.99    0.00              
+rcd                                47386  0.02      23.04  0.00    0.00               0.99    0.00              
+pboard                             596    0.02      21.80  0.00    0.00               0.99    0.00              
+DiskManagementSubscriber           57997  0.03      27.96  0.00    0.00               0.99    0.00              
+audioaccessoryd                    27959  0.02      40.68  0.00    0.00               0.99    0.00              
+corerepaird                        381    0.02      31.01  0.00    0.00               0.99    0.00              
+cfprefsd                           52023  0.02      22.44  0.00    0.00               0.99    0.00              
+containermanagerd_system           60229  0.02      27.08  0.00    0.00               0.99    0.00              
+appleaccountd                      35752  0.02      32.45  0.00    0.00               0.99    0.00              
+remotepairingd                     55163  0.02      34.88  0.00    0.00               0.99    0.00              
+dprivacyd                          55401  0.02      25.78  0.00    0.00               0.99    0.00              
+siriactionsd                       35693  0.02      38.32  0.00    0.00               0.99    0.00              
+ScreenSharingSubscriber            57987  0.02      30.83  0.00    0.00               0.99    0.00              
+UtilityExtension                   13510  0.02      26.27  0.00    0.00               0.99    0.00              
+icdd                               713    0.02      26.04  0.00    0.00               0.99    0.00              
+usbmuxd                            373    0.02      21.41  0.00    0.00               0.99    0.00              
+cfprefsd                           52036  0.02      22.47  0.00    0.00               0.99    0.00              
+devicecheckd                       60487  0.02      26.42  0.00    0.00               0.99    0.00              
+PasswordBreachAgent                15720  0.02      28.30  0.00    0.00               0.99    0.00              
+chrome_crashpad_handler            1043   0.02      24.68  0.00    0.00               0.99    0.00              
+com.apple.accessibility.mediaacc   51411  0.02      24.00  0.00    0.00               0.99    0.00              
+trustd                             51355  0.02      24.88  0.00    0.00               0.99    0.00              
+coreaudiod                         409    0.02      28.01  0.00    0.00               0.99    0.00              
+proactiveeventtrackerd             60137  0.02      22.61  0.00    0.00               0.99    0.00              
+IOMFB_bics_daemon                  342    0.02      22.73  0.00    0.00               0.99    0.00              
+neagent                            10349  0.02      25.00  0.00    0.00               0.99    0.00              
+WallpaperImageExtension            675    0.02      35.03  0.00    0.00               0.99    0.00              
+inboxupdaterd                      4295   0.02      26.42  0.00    0.00               0.99    0.00              
+simdiskimaged                      19555  0.02      29.82  0.00    0.00               0.99    0.00              
+ProtectedCloudKeySyncing           35804  0.02      26.00  0.00    0.00               0.99    0.00              
+CSExattrCryptoService              61134  0.02      37.84  0.00    0.00               0.99    0.00              
+chrome_crashpad_handler            57605  0.02      25.16  0.00    0.00               0.99    0.00              
+remoted                            346    0.02      29.00  0.00    0.00               0.99    0.00              
+aneuserd                           52048  0.02      26.76  0.00    0.00               0.99    0.00              
+systemstats                        883    0.02      26.78  0.00    0.00               0.99    0.00              
+filevaultd                         35780  0.02      30.77  0.00    0.00               0.99    0.00              
+cfprefsd                           52021  0.02      23.08  0.00    0.00               0.99    0.00              
+appleh16camerad                    541    0.02      27.61  0.00    0.00               0.99    0.00              
+appleeventsd                       523    0.02      25.06  0.00    0.00               0.99    0.00              
+triald_system                      51630  0.02      27.96  0.00    0.00               0.99    0.00              
+ptpcamerad                         61614  0.02      25.66  0.00    0.00               0.99    0.00              
+ospredictiond                      51127  0.02      25.42  0.00    0.00               0.99    0.00              
+keybagd                            52131  0.02      29.46  0.00    0.00               0.99    0.00              
+amfid                              52125  0.02      23.57  0.00    0.00               0.99    0.00              
+socketfilterfw                     445    0.02      24.03  0.00    0.00               0.99    0.00              
+InteractiveLegacyProfilesSubscri   57988  0.02      31.58  0.00    0.00               0.99    0.00              
+biometrickitd                      35247  0.02      24.84  0.00    0.00               0.99    0.00              
+FPCKService                        58105  0.02      34.55  0.00    0.00               0.99    0.00              
+systemsoundserverd                 55467  0.02      24.18  0.00    0.00               0.99    0.00              
+corespeechd_system                 350    0.02      26.30  0.00    0.00               0.99    0.00              
+ndoagent                           48380  0.02      27.39  0.00    0.00               0.99    0.00              
+mobiletimerd                       60537  0.02      27.81  0.00    0.00               0.99    0.00              
+automountd                         639    0.02      24.19  0.00    0.00               0.99    0.00              
+online-auth-agent                  51125  0.02      31.54  0.00    0.00               0.99    0.00              
+fontworker                         664    0.02      26.43  0.00    0.00               0.99    0.00              
+ctkd                               35215  0.02      26.79  0.00    0.00               0.99    0.00              
+UVCAssistant                       539    0.02      27.40  0.00    0.00               0.99    0.00              
+securityd                          374    0.02      23.37  0.00    0.00               0.99    0.00              
+ManagedConfigurationFilesSubscri   58005  0.02      31.33  0.00    0.00               0.99    0.00              
+xprotectd                          367    0.02      30.74  0.00    0.00               0.99    0.00              
+diskimagesiod                      21441  0.02      23.59  0.00    0.00               0.99    0.00              
+shazamd                            44100  0.02      29.45  0.00    0.00               0.99    0.00              
+mediaremoted                       332    0.02      28.24  0.00    0.00               0.99    0.00              
+MTLCompilerService                 59102  0.02      31.22  0.00    0.00               0.99    0.00              
+homeenergyd                        62653  0.02      31.91  0.00    0.00               0.99    0.00              
+powerexperienced                   51135  0.02      24.70  0.00    0.00               0.99    0.00              
+MessagesBlastDoorService           59566  0.02      31.39  0.00    0.00               0.99    0.00              
+siriknowledged                     51404  0.02      30.27  0.00    0.00               0.99    0.00              
+fairplayd                          847    0.02      27.64  0.00    0.00               0.99    0.00              
+IMDPersistenceAgent                35586  0.02      28.44  0.00    0.00               0.99    0.00              
+intelligenceflowd                  49345  0.02      31.64  0.00    0.00               0.99    0.00              
+parsec-fbf                         64333  0.02      28.38  0.00    0.00               0.99    0.00              
+nehelper                           85468  0.02      26.50  0.00    0.00               0.99    0.00              
+ManagedAppsSubscriber              58001  0.02      31.66  0.00    0.00               0.99    0.00              
+LegacyProfilesSubscriber           57994  0.02      37.73  0.00    0.00               0.99    0.00              
+coreservicesd                      406    0.02      25.85  0.00    0.00               0.99    0.00              
+ContinuityCaptureAgent             653    0.02      33.33  0.00    0.00               0.99    0.00              
+ManagementTestSubscriber           58003  0.02      31.64  0.00    0.00               0.99    0.00              
+logind                             387    0.02      25.99  0.00    0.00               0.99    0.00              
+AirPlayXPCHelper                   397    0.02      26.62  0.00    0.00               0.99    0.00              
+ManagedSettingsAgent               51278  0.02      30.27  0.00    0.00               0.99    0.00              
+storagekitd                        51625  0.02      27.80  0.00    0.00               0.99    0.00              
+AppleCredentialManagerDaemon       35728  0.02      25.72  0.00    0.00               0.99    0.00              
+watchlistd                         28806  0.02      30.20  0.00    0.00               0.99    0.00              
+webprivacyd                        64289  0.02      29.84  0.00    0.00               0.99    0.00              
+KernelEventAgent                   389    0.02      27.79  0.00    0.00               0.99    0.00              
+cfprefsd                           52024  0.02      30.00  0.00    0.00               0.99    0.00              
+captiveagent                       59807  0.02      26.76  0.00    0.00               0.99    0.00              
+cfprefsd                           52020  0.02      29.92  0.00    0.00               0.99    0.00              
+PlugInLibraryService               61131  0.02      31.08  0.00    0.00               0.99    0.00              
+ALL_TASKS                          -2     9160.64   93.04  1936.67 34.64              4938.15 0.00              
+
+
+*** Sampled system activity (Fri Apr 24 10:34:56 2026 +0530) (1010.28ms elapsed) ***
+
+*** Running tasks ***
+
+Name                               ID     CPU ms/s  User%  Deadlines (<2 ms, 2-5 ms)  Wakeups (Intr, Pkg idle)
+ttas_moderate_bench                64716  7893.95   99.51  0.00    0.00               0.00    0.00              
+com.apple.dt.instruments.dtsecur   61230  25.40     0.11   0.00    0.00               1.98    0.00              
+WindowServer                       401    148.77    68.02  56.47   3.96               321.96  0.00              
+DEAD_TASKS                         -1     79.72     31.44  0.00    0.00               1.98    0.00              
+Google Chrome Helper               1049   20.94     33.69  0.00    0.00               1.98    0.00              
+Instruments                        55774  12.32     74.79  0.00    0.00               162.47  0.00              
+Google Chrome Helper (Renderer)    59090  10.97     88.49  0.00    0.00               0.00    0.00              
+sysmond                            36147  32.95     24.93  0.00    0.00               0.00    0.00              
+coreduetd                          28235  28.11     90.06  0.00    0.00               0.00    0.00              
+kernel_task                        0      47.48     0.00   515.13  0.00               1385.91 0.00              
+syspolicyd                         498    4.71      95.06  0.00    0.00               0.99    0.00              
+Google Chrome                      1039   8.50      77.99  0.00    0.00               12.88   0.00              
+cloudd                             87200  27.51     78.81  0.00    0.00               9.91    0.00              
+tccd                               402    5.57      60.06  0.00    0.00               0.00    0.00              
+fileproviderd                      641    18.86     85.27  0.00    0.00               4.95    0.00              
+trustd                             414    3.52      84.11  0.00    0.00               0.00    0.00              
+nsurlsessiond                      618    15.85     75.19  0.00    0.00               3.96    0.00              
+trustd                             638    13.95     95.12  0.00    0.00               0.00    0.00              
+bird                               28152  15.53     64.07  0.00    0.00               1.98    0.00              
+Google Chrome Helper               40700  4.68      76.51  0.00    0.00               0.99    0.00              
+PerfPowerServices                  60228  8.68      83.77  0.00    0.00               0.00    0.00              
+powermetrics                       64722  5.64      22.23  0.00    0.00               0.99    0.00              
+WindowManager                      587    10.85     82.20  0.00    0.00               67.36   0.00              
+corespotlightd                     671    7.66      59.86  0.00    0.00               0.00    0.00              
+WhatsApp                           57897  8.81      77.05  0.00    0.00               132.75  0.00              
+Antigravity Helper                 57619  4.12      53.34  6.93    0.00               11.89   0.00              
+runningboardd                      407    6.48      74.70  0.00    0.00               2.97    0.00              
+Antigravity Helper (Plugin)        57622  5.50      87.82  1.98    0.00               4.95    0.00              
+suggestd                           28140  4.35      86.30  0.00    0.00               0.00    0.00              
+language_server_macos_arm          57613  4.58      42.48  385.36  12.88              532.97  0.00              
+Finder                             611    4.95      86.22  0.00    0.00               4.95    0.00              
+ControlCenter                      52737  3.73      76.08  0.00    0.00               10.90   0.00              
+rtcreportingd                      32774  3.83      69.57  0.00    0.00               0.99    0.00              
+language_server_macos_arm          57720  3.72      44.17  359.60  20.80              441.83  0.00              
+distnoted                          580    2.84      91.64  0.00    0.00               0.00    0.00              
+logd                               327    4.20      62.11  0.00    0.00               0.99    0.00              
+com.apple.DriverKit-AppleBCMWLAN   549    5.12      70.12  0.00    0.00               109.96  0.00              
+biomed                             25801  2.98      65.20  0.00    0.00               0.00    0.00              
+loginwindow                        404    3.52      65.73  0.00    0.00               8.92    0.00              
+dasd                               380    2.51      79.23  0.00    0.00               1.98    0.00              
+fseventsd                          331    2.79      22.75  0.99    0.99               10.90   0.00              
+Dock                               606    2.26      58.09  0.00    0.00               4.95    0.00              
+com.apple.CloudDocs.iCloudDriveF   737    2.45      75.30  0.00    0.00               0.00    0.00              
+Antigravity Helper (Renderer)      57609  2.66      90.24  0.00    0.00               0.99    0.00              
+spotlightknowledged                53392  2.25      39.31  0.00    0.00               0.00    0.00              
+sleep                              64754  9.78      44.11  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    64679  1.27      65.51  0.00    0.00               0.00    0.00              
+com.apple.appkit.xpc.openAndSave   55828  0.77      63.92  0.00    0.00               1.98    0.00              
+Spotlight                          740    2.08      53.56  0.00    0.00               6.93    0.00              
+SystemUIServer                     610    2.07      51.92  0.00    0.00               6.93    0.00              
+CloudTelemetryService              87202  1.94      65.12  0.00    0.00               0.00    0.00              
+apsd                               370    1.65      66.24  0.00    0.00               1.98    0.00              
+launchd                            1      1.27      46.07  0.00    0.00               0.00    0.00              
+mDNSResponder                      515    1.90      67.86  15.85   0.00               25.76   0.00              
+bash                               64478  1.35      19.35  3.96    0.00               3.96    0.00              
+gamepolicyd                        1044   0.91      66.05  0.00    0.00               2.97    0.00              
+mds                                356    1.40      51.08  0.00    0.00               5.94    0.00              
+mds_stores                         571    1.18      67.42  0.00    0.00               0.00    0.00              
+Electron                           57602  0.88      82.51  0.99    0.00               2.97    0.00              
+NotificationCenter                 697    1.18      93.13  0.00    0.00               0.00    0.00              
+filecoordinationd                  636    1.02      59.15  0.00    0.00               0.99    0.00              
+accountsd                          631    0.78      88.80  0.00    0.00               0.00    0.00              
+adid                               35214  0.70      41.26  0.00    0.00               0.00    0.00              
+contextstored                      366    0.72      57.63  0.00    0.00               0.99    0.00              
+com.apple.appkit.xpc.openAndSave   8182   0.75      68.54  0.00    0.00               0.00    0.00              
+akd                                754    0.70      65.86  0.00    0.00               0.00    0.00              
+powerd                             341    0.74      43.95  0.00    0.00               0.00    0.00              
+usermanagerd                       17928  0.72      37.85  0.00    0.00               0.00    0.00              
+com.apple.geod                     35262  0.70      26.39  0.00    0.00               0.99    0.00              
+Activity Monitor                   38244  0.72      82.69  0.00    0.00               2.97    0.00              
+distnoted                          383    0.51      49.86  0.00    0.00               0.99    0.00              
+corebrightnessd                    396    0.62      52.37  0.00    0.00               0.00    0.00              
+notifyd                            394    0.64      54.83  0.00    0.00               0.00    0.00              
+symptomsd                          490    0.51      55.77  0.00    0.00               0.00    0.00              
+com.apple.geod                     35269  0.45      24.45  0.00    0.00               0.99    0.00              
+Notes                              5369   0.67      56.81  0.00    0.00               32.69   0.00              
+launchservicesd                    371    0.47      51.36  0.00    0.00               0.99    0.00              
+opendirectoryd                     368    0.50      43.85  0.00    0.00               0.00    0.00              
+Antigravity Helper (Plugin)        57618  0.08      92.59  0.00    0.00               0.99    0.00              
+natpmpd                            64430  0.23      11.29  101.05  0.00               102.04  0.00              
+rapportd                           613    0.37      72.24  0.00    0.00               0.00    0.00              
+bluetoothd                         393    0.27      52.66  0.00    0.00               0.99    0.00              
+airportd                           466    0.31      60.79  0.00    0.00               3.96    0.00              
+callservicesd                      15580  0.37      32.53  0.00    0.00               0.00    0.00              
+audioclocksyncd                    510    0.31      55.77  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    40744  0.25      76.30  0.00    0.00               0.99    0.00              
+FeatureAccessAgent                 52547  0.26      12.66  0.00    0.00               0.99    0.00              
+identityservicesd                  660    0.16      65.07  0.00    0.00               0.00    0.00              
+imagent                            720    0.18      31.51  0.00    0.00               0.99    0.00              
+amsaccountsd                       35309  0.14      35.18  0.00    0.00               0.99    0.00              
+distnoted                          436    0.11      22.09  0.00    0.00               0.99    0.00              
+distnoted                          550    0.10      22.85  0.00    0.00               0.99    0.00              
+distnoted                          857    0.09      23.85  0.00    0.00               0.99    0.00              
+distnoted                          468    0.09      31.09  0.00    0.00               0.99    0.00              
+distnoted                          480    0.09      23.92  0.00    0.00               0.99    0.00              
+duetexpertd                        28266  0.13      60.82  0.00    0.00               0.00    0.00              
+distnoted                          830    0.09      23.69  0.00    0.00               0.99    0.00              
+distnoted                          817    0.08      24.57  0.00    0.00               0.99    0.00              
+distnoted                          516    0.08      25.60  0.00    0.00               0.99    0.00              
+distnoted                          872    0.08      25.77  0.00    0.00               0.99    0.00              
+distnoted                          540    0.08      27.09  0.00    0.00               0.99    0.00              
+distnoted                          607    0.09      26.36  0.00    0.00               0.99    0.00              
+distnoted                          57894  0.09      25.41  0.00    0.00               0.99    0.00              
+distnoted                          915    0.08      26.77  0.00    0.00               0.99    0.00              
+Music                              34319  0.08      59.13  0.00    0.00               1.98    0.00              
+distnoted                          2305   0.08      25.21  0.00    0.00               0.99    0.00              
+distnoted                          567    0.08      25.29  0.00    0.00               0.99    0.00              
+distnoted                          1007   0.08      27.48  0.00    0.00               0.99    0.00              
+Antigravity Helper                 57620  0.13      58.44  0.00    0.00               0.99    0.00              
+distnoted                          629    0.08      25.59  0.00    0.00               0.99    0.00              
+distnoted                          849    0.08      26.45  0.00    0.00               0.99    0.00              
+cameracaptured                     537    0.08      42.75  0.00    0.00               2.97    0.00              
+distnoted                          880    0.07      28.30  0.00    0.00               0.99    0.00              
+lockoutagent                       619    0.07      34.51  0.00    0.00               0.99    0.00              
+gamecontrolleragentd               59570  0.07      41.14  0.00    0.00               0.99    0.00              
+nsurlsessiond                      417    0.07      31.96  0.00    0.00               0.99    0.00              
+TV                                 51184  0.07      59.17  0.00    0.00               0.99    0.00              
+locationd                          376    0.07      65.15  0.00    0.00               0.99    0.00              
+sudo                               64719  0.06      18.68  0.00    0.00               0.00    0.00              
+Antigravity Helper                 57617  0.08      91.34  0.00    0.00               0.99    0.00              
+com.apple.quicklook.ThumbnailsAg   51624  0.05      32.41  0.00    0.00               0.99    0.00              
+Google Chrome Helper (Renderer)    16750  0.01      49.80  0.00    0.00               0.99    0.00              
+UserNotificationCenter             4294   0.06      86.53  0.00    0.00               0.99    0.00              
+thermalmonitord                    365    0.06      46.32  0.00    0.00               0.99    0.00              
+Antigravity Helper                 57607  0.07      93.57  0.00    0.00               0.99    0.00              
+syslogd                            363    0.04      12.60  0.00    0.00               0.99    0.00              
+vm_stat                            64718  0.05      18.16  0.00    0.00               0.99    0.00              
+com.apple.cmio.registerassistant   398    0.03      17.88  0.00    0.00               0.99    0.00              
+searchpartyuseragent               35240  0.03      20.97  0.00    0.00               0.99    0.00              
+translationd                       61598  0.03      53.21  0.00    0.00               0.99    0.00              
+DTServiceHub                       55824  0.03      37.21  0.00    0.00               0.99    0.00              
+wifip2pd                           27008  0.03      28.76  0.00    0.00               0.00    0.00              
+coreautha                          844    0.02      21.40  0.00    0.00               0.99    0.00              
+configd                            339    0.03      27.18  0.00    0.00               0.99    0.00              
+Preview                            61611  0.02      24.73  0.00    0.00               0.99    0.00              
+watchdogd                          352    0.02      27.42  0.00    0.00               0.99    0.00              
+Terminal                           52316  0.02      24.40  0.00    0.00               0.99    0.00              
+assistantd                         28112  0.02      34.58  0.00    0.00               0.99    0.00              
+SafariBookmarksSyncAgent           34205  0.02      25.37  0.00    0.00               0.99    0.00              
+replayd                            59581  0.02      25.00  0.00    0.00               0.99    0.00              
+ThemeWidgetControlViewService      62769  0.02      26.87  0.00    0.00               0.99    0.00              
+AssetCacheLocatorService           51406  0.02      26.23  0.00    0.00               0.99    0.00              
+sharingd                           717    0.03      74.47  0.00    0.00               0.00    0.00              
+mDNSResponderHelper                527    0.01      45.70  0.00    0.00               0.99    0.00              
+ALL_TASKS                          -2     8568.73   96.05  1447.12 38.60              3525.75 0.00              
+
+
+*** Sampled system activity (Fri Apr 24 10:34:57 2026 +0530) (1005.75ms elapsed) ***
+
+*** Running tasks ***
+
+Name                               ID     CPU ms/s  User%  Deadlines (<2 ms, 2-5 ms)  Wakeups (Intr, Pkg idle)
+ttas_moderate_bench                64716  7806.24   99.41  0.00    0.00               0.00    0.00              
+com.apple.dt.instruments.dtsecur   61230  17.33     0.04   0.00    0.00               1.99    0.00              
+Antigravity Helper (GPU)           57606  26.40     35.89  0.00    0.00               15.89   0.00              
+Antigravity Helper (Renderer)      57609  42.22     90.26  0.00    0.00               3.97    0.00              
+WindowServer                       401    156.41    66.13  55.63   1.99               237.43  0.00              
+fileproviderd                      641    108.10    72.20  0.00    0.00               5.96    0.00              
+sysmond                            36147  26.15     26.33  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    59090  51.07     94.01  5.96    9.93               41.72   0.00              
+Google Chrome                      1039   29.15     81.84  0.00    0.00               17.88   0.00              
+mds                                356    80.55     36.73  0.00    0.00               18.88   0.00              
+Finder                             611    75.57     59.62  0.00    0.00               11.92   0.00              
+Instruments                        55774  17.06     78.79  0.00    0.00               92.39   0.00              
+com.apple.appkit.xpc.openAndSave   55828  41.64     54.56  0.00    0.00               0.99    0.00              
+com.apple.appkit.xpc.openAndSave   8182   46.38     56.64  0.00    0.00               1.99    0.00              
+Google Chrome Helper               1049   21.05     60.76  0.00    0.00               112.26  0.00              
+mds_stores                         571    44.82     49.04  0.00    0.00               0.00    0.00              
+kernel_task                        0      77.74     0.00   679.51  0.00               1802.09 0.00              
+BiomeAgent                         599    40.05     46.69  0.00    0.00               0.00    0.00              
+cloudd                             87200  50.02     81.67  0.00    0.00               2.98    0.00              
+powermetrics                       64722  7.22      9.22   0.00    0.00               0.99    0.00              
+nsurlsessiond                      618    42.42     75.73  0.00    0.00               11.92   0.00              
+Google Chrome Helper (Renderer)    34070  8.31      91.88  0.00    0.00               0.00    0.00              
+bird                               28152  33.03     64.78  0.00    0.00               0.00    0.00              
+Spotlight                          740    22.79     82.65  0.00    0.00               0.00    0.00              
+DEAD_TASKS                         -1     17.91     41.83  0.00    0.00               1.99    0.00              
+trustd                             638    14.09     94.43  0.00    0.00               0.00    0.00              
+ContextStoreAgent                  32867  14.78     78.45  0.00    0.00               0.99    0.00              
+duetexpertd                        28266  18.66     61.51  0.00    0.00               0.99    0.00              
+dasd                               380    14.28     71.47  1.99    0.00               1.99    0.00              
+WhatsApp                           57897  19.28     81.85  0.00    0.00               135.11  0.00              
+WindowManager                      587    12.71     94.78  0.00    0.00               1.99    0.00              
+runningboardd                      407    15.42     75.95  0.00    0.00               9.93    0.00              
+Activity Monitor                   38244  13.68     52.33  0.00    0.00               7.95    0.00              
+fseventsd                          331    10.15     31.13  2.98    0.00               27.82   0.00              
+Google Chrome Helper (Renderer)    40744  6.23      85.28  0.00    0.00               1.99    0.00              
+logd                               327    8.11      62.42  0.00    0.00               0.00    0.00              
+Google Chrome Helper               40700  4.07      63.49  0.00    0.00               5.96    0.00              
+launchservicesd                    371    5.65      58.95  0.00    0.00               0.00    0.00              
+language_server_macos_arm          57720  5.90      55.36  389.43  15.89              471.88  0.00              
+distnoted                          580    4.98      87.46  0.00    0.00               0.00    0.00              
+locationd                          376    4.14      86.04  0.00    0.00               1.99    0.00              
+Electron                           57602  1.80      75.61  0.00    0.00               0.00    0.00              
+corespotlightd                     671    5.11      73.23  0.00    0.00               0.00    0.00              
+language_server_macos_arm          57613  5.60      43.06  427.18  8.94               580.17  0.00              
+com.apple.DriverKit-AppleBCMWLAN   549    8.28      69.26  0.00    0.00               161.93  0.00              
+proactived                         32870  3.38      63.67  0.00    0.00               0.00    0.00              
+IntelligencePlatformComputeServi   43536  5.08      54.96  0.00    0.00               0.00    0.00              
+Dock                               606    5.22      53.48  0.00    0.00               35.76   0.00              
+Antigravity Helper (Plugin)        57622  3.26      81.00  2.98    0.00               5.96    0.00              
+Antigravity Helper                 57619  2.03      50.07  8.94    0.99               15.89   0.00              
+launchd                            1      2.36      51.48  0.00    0.00               0.00    0.00              
+com.apple.CloudDocs.iCloudDriveF   737    3.55      71.82  0.00    0.00               0.00    0.00              
+sleep                              64760  12.66     45.19  0.00    0.00               0.00    0.00              
+routined                           27054  3.30      75.30  0.00    0.00               0.00    0.00              
+mDNSResponder                      515    3.66      68.48  22.85   0.99               32.78   0.00              
+filecoordinationd                  636    2.81      67.89  0.00    0.00               0.99    0.00              
+secd                               616    2.51      83.81  0.00    0.00               0.00    0.00              
+rtcreportingd                      32774  2.67      69.99  0.00    0.00               0.99    0.00              
+accountsd                          631    1.62      87.33  0.00    0.00               0.99    0.00              
+contextstored                      366    2.07      68.69  0.00    0.00               0.00    0.00              
+symptomsd                          490    2.39      64.21  0.00    0.00               0.99    0.00              
+Google Chrome Helper (Renderer)    16750  0.69      66.67  0.00    0.00               0.99    0.00              
+suggestd                           28140  1.93      71.44  0.00    0.00               0.99    0.00              
+airportd                           466    1.73      63.81  0.00    0.00               1.99    0.00              
+diskarbitrationd                   359    0.64      70.62  0.00    0.00               0.00    0.00              
+gamepolicyd                        1044   1.79      68.69  0.00    0.00               0.99    0.00              
+Antigravity Helper                 57621  1.12      64.82  2.98    0.00               6.95    0.00              
+PerfPowerServices                  60228  1.82      66.35  0.00    0.00               0.00    0.00              
+adid                               35214  1.40      43.36  0.00    0.00               0.00    0.00              
+opendirectoryd                     368    1.51      44.45  0.00    0.00               0.00    0.00              
+akd                                754    1.43      66.90  0.00    0.00               0.00    0.00              
+bash                               64478  1.45      18.79  5.96    0.00               5.96    0.00              
+com.apple.SafariPlatformSupport.   1066   0.17      63.26  0.00    0.00               0.00    0.00              
+linkd                              35607  1.25      68.31  0.00    0.00               0.00    0.00              
+ThemeWidgetControlViewService      59076  0.17      59.01  0.00    0.00               0.00    0.00              
+ThemeWidgetControlViewService      61936  0.18      70.02  0.00    0.00               0.00    0.00              
+SystemUIServer                     610    1.11      44.39  0.00    0.00               0.00    0.00              
+CloudTelemetryService              87202  1.25      65.74  0.00    0.00               0.00    0.00              
+QuickLookUIService                 8183   0.17      61.70  0.00    0.00               0.00    0.00              
+QLPreviewGenerationExtension       19629  0.16      57.98  0.00    0.00               0.00    0.00              
+LookupViewService                  49845  0.16      65.86  0.00    0.00               0.00    0.00              
+ThemeWidgetControlViewService      56775  0.16      63.15  0.00    0.00               0.00    0.00              
+revisiond                          388    1.23      43.43  0.00    0.00               1.99    0.00              
+com.apple.SafariPlatformSupport.   8189   0.16      64.77  0.00    0.00               0.00    0.00              
+intelligencecontextd               53880  0.15      56.02  0.00    0.00               0.00    0.00              
+QuickLookUIService                 55829  0.15      66.55  0.00    0.00               0.00    0.00              
+spotlightknowledged                53392  0.94      49.61  0.00    0.00               0.00    0.00              
+Notes                              5369   1.63      70.86  0.00    0.00               37.75   0.00              
+notifyd                            394    0.85      33.43  0.00    0.00               0.00    0.00              
+usermanagerd                       17928  0.94      58.20  0.00    0.00               0.00    0.00              
+powerd                             341    0.85      44.74  0.00    0.00               0.00    0.00              
+contentlinkingd                    33750  0.12      56.67  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    64679  0.78      79.64  0.00    0.00               0.00    0.00              
+Google Chrome Helper               1422   0.13      52.61  0.00    0.00               0.99    0.00              
+Google Chrome Helper (Renderer)    57491  0.20      83.94  0.00    0.00               0.00    0.00              
+swtransparencyd                    60354  0.83      24.03  0.00    0.00               2.98    0.00              
+CursorUIViewService                750    0.54      67.36  0.00    0.00               0.00    0.00              
+ControlCenter                      52737  0.63      57.75  0.00    0.00               1.99    0.00              
+universalaccessd                   592    0.40      80.76  0.00    0.00               0.00    0.00              
+corebrightnessd                    396    0.64      51.60  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    43397  0.18      87.98  0.00    0.00               0.00    0.00              
+TV                                 51184  0.60      66.55  0.00    0.00               2.98    0.00              
+cfprefsd                           581    0.38      44.77  0.00    0.00               0.00    0.00              
+UserEventAgent                     329    0.44      75.20  0.00    0.00               0.00    0.00              
+gamed                              57873  0.47      32.46  0.00    0.00               0.00    0.00              
+PAH_Extension                      751    0.53      65.83  0.00    0.00               0.00    0.00              
+Preview                            61611  0.48      63.24  0.00    0.00               0.00    0.00              
+Music                              34319  0.47      69.94  0.00    0.00               0.99    0.00              
+Siri                               34266  0.40      66.01  0.00    0.00               0.00    0.00              
+lsd                                601    0.35      48.29  0.00    0.00               0.00    0.00              
+Terminal                           52316  0.41      65.65  0.00    0.00               0.99    0.00              
+callservicesd                      15580  0.51      44.25  0.00    0.00               0.00    0.00              
+useractivityd                      700    0.40      64.05  0.00    0.00               0.99    0.00              
+TextInputMenuAgent                 722    0.35      61.12  0.00    0.00               0.00    0.00              
+SiriNCService                      34287  0.36      65.10  0.00    0.00               1.99    0.00              
+com.apple.geod                     35268  0.36      27.75  0.00    0.00               0.99    0.00              
+Google Chrome Helper (Renderer)    16763  0.09      74.05  0.00    0.00               0.00    0.00              
+UserNotificationCenter             4294   0.35      58.64  0.00    0.00               0.99    0.00              
+diagnostics_agent                  721    0.36      16.29  0.00    0.00               0.00    0.00              
+ShortcutsViewService               35355  0.33      51.76  0.00    0.00               0.00    0.00              
+NotificationCenter                 697    0.33      71.88  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    16762  0.14      66.79  0.00    0.00               0.00    0.00              
+AMPLibraryAgent                    49254  0.32      11.04  0.00    0.00               0.99    0.00              
+audioclocksyncd                    510    0.30      54.20  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    57506  0.13      69.79  0.00    0.00               0.99    0.00              
+syspolicyd                         498    0.30      57.45  0.00    0.00               0.99    0.00              
+com.apple.SafariPlatformSupport.   59135  0.31      66.76  0.00    0.00               0.00    0.00              
+com.apple.appkit.xpc.openAndSave   61615  0.27      66.22  0.00    0.00               0.00    0.00              
+WiFiAgent                          744    0.32      52.52  0.00    0.00               0.00    0.00              
+ThemeWidgetControlViewService      62769  0.29      71.84  0.00    0.00               0.00    0.00              
+com.apple.SafariPlatformSupport.   16362  0.27      63.97  0.00    0.00               0.00    0.00              
+com.apple.SafariPlatformSupport.   57623  0.27      64.05  0.00    0.00               0.00    0.00              
+ShareSheetUI                       36281  0.28      68.54  0.00    0.00               0.00    0.00              
+QuickLookUIService                 61616  0.25      65.36  0.00    0.00               0.00    0.00              
+nbagent                            52058  0.27      57.91  0.00    0.00               0.00    0.00              
+CoreLocationAgent                  25723  0.23      53.08  0.00    0.00               0.00    0.00              
+storeuid                           57872  0.25      57.09  0.00    0.00               0.00    0.00              
+AutoFillPanelService               43653  0.21      59.86  0.00    0.00               0.00    0.00              
+AccessibilityUIServer              620    0.20      60.28  0.00    0.00               0.00    0.00              
+SoftwareUpdateNotificationManage   33103  0.20      60.34  0.00    0.00               0.00    0.00              
+CoreServicesUIAgent                51537  0.19      65.26  0.00    0.00               0.00    0.00              
+AppSSOAgent                        35371  0.18      63.53  0.00    0.00               0.00    0.00              
+nearbyd                            688    0.19      19.35  0.00    0.00               0.99    0.00              
+BackgroundTaskManagementAgent      52447  0.19      46.53  0.00    0.00               0.00    0.00              
+SimulatorTrampoline                55167  0.17      50.31  0.00    0.00               0.00    0.00              
+GamePolicyAgent                    57874  0.17      55.50  0.00    0.00               0.00    0.00              
+nsattributedstringagent            52196  0.16      53.80  0.00    0.00               0.00    0.00              
+Keychain Circle Notification       51128  0.15      49.60  0.00    0.00               0.00    0.00              
+Antigravity Helper (Plugin)        57618  0.17      60.65  0.00    0.00               0.00    0.00              
+com.apple.dock.extra               701    0.15      50.26  0.00    0.00               0.99    0.00              
+com.apple.CoreSimulator.CoreSimu   55162  0.15      53.32  0.00    0.00               0.00    0.00              
+AssetCacheLocatorService           51406  0.12      41.72  0.00    0.00               0.00    0.00              
+ViewBridgeAuxiliary                663    0.13      57.57  0.00    0.00               0.00    0.00              
+PowerChime                         1535   0.14      53.12  0.00    0.00               0.00    0.00              
+AirPlayUIAgent                     719    0.13      51.75  0.00    0.00               0.00    0.00              
+coreautha                          844    0.14      55.50  0.00    0.00               0.00    0.00              
+LinkedNotesUIService               3475   0.14      56.30  0.00    0.00               0.00    0.00              
+loginwindow                        404    0.14      59.26  0.00    0.00               0.00    0.00              
+WallpaperAgent                     634    0.12      55.33  0.00    0.00               0.00    0.00              
+bluetoothd                         393    0.10      50.59  0.00    0.00               0.00    0.00              
+SafariBookmarksSyncAgent           34205  0.10      35.27  0.00    0.00               0.99    0.00              
+sharingd                           717    0.14      60.01  0.00    0.00               0.00    0.00              
+talagentd                          605    0.12      55.35  0.00    0.00               0.00    0.00              
+vm_stat                            64718  0.11      9.93   0.00    0.00               0.99    0.00              
+audioanalyticsd                    51123  0.08      16.92  0.00    0.00               0.99    0.00              
+lockoutagent                       619    0.08      34.56  0.00    0.00               0.99    0.00              
+mobiletimerd                       60537  0.08      29.37  0.00    0.00               0.99    0.00              
+CommCenter                         35604  0.07      49.56  0.00    0.00               0.00    0.00              
+Antigravity Helper (Plugin)        59495  0.08      65.67  1.99    0.00               3.97    0.00              
+Antigravity Helper                 57620  0.08      83.25  0.99    0.00               1.99    0.00              
+Antigravity Helper (Plugin)        59496  0.08      66.68  1.99    0.00               3.97    0.00              
+iconservicesagent                  50766  0.06      9.86   0.00    0.00               0.99    0.00              
+coreduetd                          28235  0.05      36.47  0.00    0.00               0.99    0.00              
+sudo                               64719  0.05      18.47  0.00    0.00               0.00    0.00              
+thermalmonitord                    365    0.06      45.34  0.00    0.00               0.99    0.00              
+Antigravity Helper (Plugin)        59520  0.06      73.48  1.99    0.00               3.97    0.00              
+cameracaptured                     537    0.05      35.12  0.00    0.00               1.99    0.00              
+VTDecoderXPCService                55634  0.02      20.64  0.00    0.00               0.99    0.00              
+chronod                            673    0.03      42.28  0.00    0.00               0.99    0.00              
+systemstats                        335    0.03      25.04  0.00    0.00               0.99    0.00              
+wifip2pd                           27008  0.02      51.14  0.00    0.00               0.00    0.00              
+mDNSResponderHelper                527    0.01      35.94  0.00    0.00               0.99    0.00              
+natpmpd                            64430  0.01      25.90  0.00    0.00               0.99    0.00              
+ALL_TASKS                          -2     9187.22   93.51  1614.72 38.78              3999.01 0.00              
+
+
+*** Sampled system activity (Fri Apr 24 10:34:58 2026 +0530) (1010.65ms elapsed) ***
+
+*** Running tasks ***
+
+Name                               ID     CPU ms/s  User%  Deadlines (<2 ms, 2-5 ms)  Wakeups (Intr, Pkg idle)
+ttas_moderate_bench                64716  7768.61   99.44  0.00    0.00               0.00    0.00              
+com.apple.dt.instruments.dtsecur   61230  22.13     0.03   0.00    0.00               0.99    0.00              
+Antigravity Helper (Renderer)      57609  104.86    94.81  5.94    2.97               21.77   0.00              
+WindowServer                       401    143.03    63.27  102.91  0.99               312.68  0.00              
+Electron                           57602  42.34     83.82  5.94    0.99               30.67   0.00              
+sysmond                            36147  31.75     25.05  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    59090  59.59     94.41  6.93    4.95               27.71   0.00              
+BiomeAgent                         599    29.31     45.97  0.00    0.00               0.00    0.00              
+Google Chrome                      1039   26.17     80.81  0.00    0.00               31.66   0.00              
+fileproviderd                      641    58.96     73.53  0.00    0.00               4.95    0.00              
+kernel_task                        0      71.71     0.00   551.16  0.00               1426.87 0.00              
+Antigravity Helper (GPU)           57606  33.45     70.43  0.00    0.00               111.81  0.00              
+Google Chrome Helper               1049   16.20     62.38  0.00    0.00               92.02   0.00              
+Instruments                        55774  6.46      68.57  0.00    0.00               104.89  0.00              
+syspolicyd                         498    3.64      94.01  0.00    0.00               0.99    0.00              
+DEAD_TASKS                         -1     18.04     40.07  0.00    0.00               1.98    0.00              
+tccd                               402    3.32      66.01  0.00    0.00               0.00    0.00              
+WindowManager                      587    21.78     94.23  0.00    0.00               2.97    0.00              
+Spotlight                          740    20.87     89.64  0.00    0.00               0.00    0.00              
+com.apple.appkit.xpc.openAndSave   55828  5.94      68.44  0.00    0.00               0.99    0.00              
+nsurlsessiond                      618    22.54     76.16  0.00    0.00               10.88   0.00              
+cloudd                             87200  22.84     78.90  0.00    0.00               11.87   0.00              
+fseventsd                          331    24.01     69.51  2.97    0.99               16.82   0.00              
+Finder                             611    18.47     65.19  0.00    0.00               6.93    0.00              
+CursorUIViewService                750    22.86     83.13  0.00    0.00               1.98    0.00              
+mds                                356    15.95     37.77  0.00    0.00               10.88   0.00              
+powermetrics                       64722  8.27      9.05   0.00    0.00               0.99    0.00              
+trustd                             414    1.75      91.88  0.00    0.00               0.00    0.00              
+ContextStoreAgent                  32867  13.86     82.63  0.00    0.00               0.00    0.00              
+trustd                             638    12.83     92.16  0.00    0.00               0.00    0.00              
+mds_stores                         571    11.57     56.73  0.00    0.00               0.00    0.00              
+bird                               28152  11.65     66.79  0.00    0.00               1.98    0.00              
+com.apple.appkit.xpc.openAndSave   8182   2.71      78.04  0.00    0.00               0.00    0.00              
+runningboardd                      407    8.96      77.07  0.00    0.00               3.96    0.00              
+WhatsApp                           57897  9.96      77.89  0.00    0.00               140.51  0.00              
+com.apple.CloudDocs.iCloudDriveF   737    5.14      74.02  0.00    0.00               0.00    0.00              
+launchservicesd                    371    4.80      61.01  0.00    0.00               0.00    0.00              
+loginwindow                        404    6.23      69.58  0.00    0.00               14.84   0.00              
+corespotlightd                     671    4.81      71.76  0.00    0.00               0.00    0.00              
+language_server_macos_arm          57720  4.86      45.78  412.63  20.78              496.73  0.00              
+language_server_macos_arm          57613  4.95      45.77  342.37  11.87              502.67  0.00              
+Antigravity Helper (Plugin)        57622  3.13      81.66  4.95    0.00               7.92    0.00              
+proactived                         32870  2.62      62.51  0.00    0.00               0.00    0.00              
+natpmpd                            64430  3.34      11.59  1017.22 0.00               1018.20 0.00              
+logd                               327    5.05      58.60  0.00    0.00               0.00    0.00              
+contextstored                      366    2.03      66.48  0.00    0.00               0.99    0.00              
+ViewBridgeAuxiliary                663    1.99      51.66  0.00    0.00               0.00    0.00              
+Antigravity Helper                 57619  1.79      48.33  6.93    0.00               11.87   0.00              
+dasd                               380    1.21      75.18  0.00    0.00               0.00    0.00              
+com.apple.DriverKit-AppleBCMWLAN   549    5.91      71.21  0.00    0.00               116.76  0.00              
+rtcreportingd                      32774  3.79      67.91  0.00    0.00               1.98    0.00              
+Activity Monitor                   38244  3.85      83.02  0.00    0.00               5.94    0.00              
+IntelligencePlatformComputeServi   43536  3.76      71.16  0.00    0.00               0.00    0.00              
+distnoted                          580    2.10      78.93  0.00    0.00               0.00    0.00              
+com.apple.SafariPlatformSupport.   57623  0.35      67.87  0.00    0.00               0.00    0.00              
+filecoordinationd                  636    2.06      67.58  0.00    0.00               0.99    0.00              
+sleep                              64764  19.42     42.51  0.00    0.00               0.00    0.00              
+launchd                            1      1.38      48.52  0.00    0.00               0.99    0.00              
+Dock                               606    2.62      51.59  0.00    0.00               22.76   0.00              
+com.apple.hiservices-xpcservice    35194  0.53      32.16  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    40744  1.27      76.58  0.00    0.00               1.98    0.00              
+Google Chrome Helper               40700  1.65      57.52  0.00    0.00               0.00    0.00              
+apsd                               370    1.64      66.11  0.00    0.00               1.98    0.00              
+spotlightknowledged                53392  1.37      45.74  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    16750  0.37      72.71  0.00    0.00               1.98    0.00              
+bash                               64478  1.43      18.85  5.94    0.00               5.94    0.00              
+gamepolicyd                        1044   1.21      68.38  0.00    0.00               2.97    0.00              
+symptomsd                          490    1.43      64.99  0.00    0.00               0.00    0.00              
+ThemeWidgetControlViewService      61936  0.19      64.41  0.00    0.00               0.00    0.00              
+CloudTelemetryService              87202  1.19      64.89  0.00    0.00               0.99    0.00              
+SystemUIServer                     610    1.05      45.83  0.00    0.00               0.00    0.00              
+accountsd                          631    0.80      87.03  0.00    0.00               0.99    0.00              
+QuickLookUIService                 55829  0.15      57.49  0.00    0.00               0.00    0.00              
+mDNSResponder                      515    1.46      73.17  11.87   0.00               19.79   0.00              
+duetexpertd                        28266  1.22      68.28  0.00    0.00               0.99    0.00              
+Notes                              5369   1.68      72.26  0.00    0.00               37.60   0.00              
+powerd                             341    1.03      43.83  0.00    0.00               0.00    0.00              
+PerfPowerServices                  60228  1.12      60.09  0.00    0.00               0.00    0.00              
+Antigravity Helper                 57620  0.13      82.81  0.00    0.00               0.00    0.00              
+adid                               35214  0.72      39.90  0.00    0.00               0.00    0.00              
+intelligencecontextd               53880  0.18      63.55  0.00    0.00               0.00    0.00              
+akd                                754    0.71      68.02  0.00    0.00               0.00    0.00              
+Antigravity Helper (Plugin)        57618  0.09      52.81  0.00    0.00               0.00    0.00              
+universalaccessd                   592    0.43      74.40  0.00    0.00               0.00    0.00              
+corebrightnessd                    396    0.68      50.38  0.00    0.00               0.00    0.00              
+usermanagerd                       17928  0.63      57.42  0.00    0.00               0.00    0.00              
+ControlCenter                      52737  0.59      59.37  0.00    0.00               1.98    0.00              
+Antigravity Helper                 57621  0.59      67.60  0.99    0.00               2.97    0.00              
+notifyd                            394    0.55      30.09  0.00    0.00               0.00    0.00              
+TV                                 51184  0.55      69.41  0.00    0.00               1.98    0.00              
+PAH_Extension                      751    0.54      66.43  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    16762  0.10      56.97  0.00    0.00               0.00    0.00              
+contentlinkingd                    33750  0.06      53.69  0.00    0.00               0.00    0.00              
+Music                              34319  0.47      69.09  0.00    0.00               0.99    0.00              
+Preview                            61611  0.50      64.92  0.00    0.00               0.99    0.00              
+airportd                           466    0.42      42.55  0.00    0.00               1.98    0.00              
+Siri                               34266  0.39      65.49  0.00    0.00               0.00    0.00              
+Terminal                           52316  0.42      64.04  0.00    0.00               0.99    0.00              
+TextInputMenuAgent                 722    0.38      60.97  0.00    0.00               0.00    0.00              
+NotificationCenter                 697    0.41      68.83  0.00    0.00               0.99    0.00              
+netbiosd                           64444  0.37      17.29  0.00    0.00               0.00    0.00              
+Google Chrome Helper               1053   0.05      73.95  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    57506  0.06      73.26  0.00    0.00               0.00    0.00              
+ShortcutsViewService               35355  0.33      50.28  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    16763  0.06      74.03  0.00    0.00               0.00    0.00              
+SiriNCService                      34287  0.30      65.60  0.00    0.00               0.00    0.00              
+ShareSheetUI                       36281  0.35      70.19  0.00    0.00               0.00    0.00              
+audioclocksyncd                    510    0.31      55.26  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    64679  0.30      74.19  0.00    0.00               0.00    0.00              
+Antigravity Helper (Renderer)      57612  0.09      79.78  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    57491  0.16      63.20  0.00    0.00               0.99    0.00              
+ThemeWidgetControlViewService      62769  0.29      69.76  0.00    0.00               0.00    0.00              
+com.apple.SafariPlatformSupport.   59135  0.30      66.06  0.00    0.00               0.00    0.00              
+com.apple.appkit.xpc.openAndSave   61615  0.25      66.15  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    43397  0.12      74.30  0.00    0.00               0.00    0.00              
+suggestd                           28140  0.22      74.20  0.00    0.00               0.00    0.00              
+com.apple.SafariPlatformSupport.   16362  0.26      63.76  0.00    0.00               0.00    0.00              
+QuickLookUIService                 8183   0.32      59.66  0.00    0.00               0.99    0.00              
+QuickLookUIService                 61616  0.24      63.43  0.00    0.00               0.00    0.00              
+opendirectoryd                     368    0.23      58.30  0.00    0.00               0.00    0.00              
+ThemeWidgetControlViewService      56775  0.27      59.67  0.00    0.00               0.00    0.00              
+useractivityd                      700    0.25      69.24  0.00    0.00               0.99    0.00              
+gamed                              57873  0.22      56.85  0.00    0.00               0.00    0.00              
+storeuid                           57872  0.25      51.68  0.00    0.00               0.99    0.00              
+nbagent                            52058  0.26      53.94  0.00    0.00               0.99    0.00              
+WiFiAgent                          744    0.26      59.22  0.00    0.00               0.99    0.00              
+ThemeWidgetControlViewService      59076  0.26      62.49  0.00    0.00               0.00    0.00              
+callservicesd                      15580  0.24      67.79  0.00    0.00               0.00    0.00              
+rtadvd                             64431  0.27      15.18  0.00    0.00               0.99    0.00              
+UserNotificationCenter             4294   0.27      58.22  0.00    0.00               0.99    0.00              
+LookupViewService                  49845  0.30      63.83  0.00    0.00               0.00    0.00              
+com.apple.SafariPlatformSupport.   1066   0.29      62.49  0.00    0.00               0.00    0.00              
+com.apple.SafariPlatformSupport.   8189   0.27      66.50  0.00    0.00               0.00    0.00              
+QLPreviewGenerationExtension       19629  0.27      62.14  0.00    0.00               0.00    0.00              
+Google Chrome Helper               1422   0.21      69.93  0.00    0.00               0.99    0.00              
+AccessibilityUIServer              620    0.18      60.59  0.00    0.00               0.00    0.00              
+CoreServicesUIAgent                51537  0.18      66.19  0.00    0.00               0.00    0.00              
+AppSSOAgent                        35371  0.17      63.28  0.00    0.00               0.00    0.00              
+CoreLocationAgent                  25723  0.20      57.40  0.00    0.00               0.00    0.00              
+SoftwareUpdateNotificationManage   33103  0.18      61.08  0.00    0.00               0.00    0.00              
+AutoFillPanelService               43653  0.20      63.70  0.00    0.00               0.00    0.00              
+BackgroundTaskManagementAgent      52447  0.15      46.98  0.00    0.00               0.00    0.00              
+WirelessRadioManagerd              511    0.14      57.63  0.00    0.00               0.00    0.00              
+WallpaperAgent                     634    0.14      46.45  0.00    0.00               0.00    0.00              
+nsattributedstringagent            52196  0.15      51.98  0.00    0.00               0.00    0.00              
+com.apple.CoreSimulator.CoreSimu   55162  0.16      53.27  0.00    0.00               0.00    0.00              
+SimulatorTrampoline                55167  0.14      50.88  0.00    0.00               0.00    0.00              
+com.apple.dock.extra               701    0.13      52.26  0.00    0.00               0.00    0.00              
+GamePolicyAgent                    57874  0.14      54.87  0.00    0.00               0.00    0.00              
+Keychain Circle Notification       51128  0.13      51.72  0.00    0.00               0.00    0.00              
+AirPlayUIAgent                     719    0.12      56.16  0.00    0.00               0.00    0.00              
+coreautha                          844    0.12      57.55  0.00    0.00               0.00    0.00              
+locationd                          376    0.13      57.10  0.00    0.00               1.98    0.00              
+bluetoothd                         393    0.10      50.56  0.00    0.00               0.00    0.00              
+LinkedNotesUIService               3475   0.14      55.60  0.00    0.00               0.00    0.00              
+sharingd                           717    0.13      57.70  0.00    0.00               0.00    0.00              
+PowerChime                         1535   0.13      57.99  0.00    0.00               0.00    0.00              
+talagentd                          605    0.12      55.54  0.00    0.00               0.00    0.00              
+itunescloudd                       37016  0.10      12.85  0.00    0.00               0.99    0.00              
+vm_stat                            64718  0.10      10.92  0.00    0.00               0.99    0.00              
+Google Chrome Helper               1421   0.13      81.02  0.00    0.00               1.98    0.00              
+CommCenter                         35604  0.08      48.78  0.00    0.00               0.00    0.00              
+Google Chrome Helper (Renderer)    34070  0.13      77.76  0.00    0.00               0.99    0.00              
+lockoutagent                       619    0.07      35.80  0.00    0.00               0.99    0.00              
+diagnostics_agent                  721    0.08      45.92  0.00    0.00               0.00    0.00              
+lsd                                601    0.10      11.04  0.00    0.00               0.99    0.00              
+cameracaptured                     537    0.06      29.40  0.00    0.00               1.98    0.00              
+nsurlsessiond                      417    0.06      34.84  0.00    0.00               0.99    0.00              
+thermalmonitord                    365    0.06      45.06  0.00    0.00               0.99    0.00              
+sudo                               64719  0.06      20.75  0.00    0.00               0.00    0.00              
+voicebankingd                      51192  0.06      14.62  0.00    0.00               0.99    0.00              
+configd                            339    0.06      18.99  0.00    0.00               0.00    0.00              
+cfprefsd                           403    0.05      30.27  0.00    0.00               0.99    0.00              
+cfprefsd                           581    0.04      31.43  0.00    0.00               0.99    0.00              
+softwareupdated                    35314  0.05      17.04  0.00    0.00               0.99    0.00              
+sandboxd                           51408  0.05      28.41  0.00    0.00               0.99    0.00              
+replayd                            59581  0.04      17.32  0.00    0.00               0.99    0.00              
+syncdefaultsd                      51195  0.03      20.98  0.00    0.00               0.99    0.00              
+mdworker_shared                    64740  0.03      24.40  0.00    0.00               0.99    0.00              
+mdworker_shared                    64684  0.03      32.52  0.00    0.00               0.99    0.00              
+mdworker_shared                    64739  0.03      18.61  0.00    0.00               0.99    0.00              
+uncd                               64730  0.03      23.61  0.00    0.00               0.99    0.00              
+analyticsd                         420    0.02      32.79  0.00    0.00               0.99    0.00              
+photolibraryd                      35756  0.02      29.03  0.00    0.00               0.99    0.00              
+mediaanalysisd                     32902  0.02      25.05  0.00    0.00               0.99    0.00              
+wifip2pd                           27008  0.01      42.02  0.00    0.00               0.00    0.00              
+mDNSResponderHelper                527    0.01      46.21  0.00    0.00               0.99    0.00              
+ALL_TASKS                          -2     8819.69   95.33  2478.61 43.54              4706.88 0.00              

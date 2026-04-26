@@ -1,0 +1,6 @@
+test,mode,op,workload,padding,threads,time,throughput
+test=0 mode=0 op=1 threads=1 time=0.381243 throughput=262299897.777745
+test=0 mode=0 op=1 threads=2 time=3.548655 throughput=56359381.229565
+test=0 mode=0 op=1 threads=4 time=12.449135 throughput=32130746.433681
+test=0 mode=0 op=1 threads=8 time=109.442278 throughput=7309789.366771
+test=0 mode=0 op=1 threads=16 time=266.889126 throughput=5994998.837083

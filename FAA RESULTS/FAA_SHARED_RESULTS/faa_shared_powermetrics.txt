@@ -1,0 +1,113 @@
+faa_shared_bench                   38897  995.82    99.19  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  1843.68   99.80  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  1996.26   99.83  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  2000.11   99.81  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  2933.05   99.89  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  3993.24   99.81  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  3985.70   99.87  0.00    0.00               0.00    0.00              
+[38897]faa_shared_bench                	<calculating>
+faa_shared_bench                   38897  3993.22   99.87  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  3998.42   99.81  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  4003.33   99.91  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  3994.16   99.76  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  3989.34   99.82  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  4773.29   99.73  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7933.07   99.83  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7969.65   99.83  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7938.45   99.77  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7944.10   99.83  0.00    0.00               0.00    0.00              
+[38897]faa_shared_bench                	   4593.95	<calculating>
+faa_shared_bench                   38897  7938.13   99.87  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7908.18   99.78  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7934.20   99.86  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7939.14   99.84  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7795.89   99.50  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7930.72   99.90  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7983.46   99.94  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7967.75   99.94  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  8049.34   99.95  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7987.32   99.93  0.00    0.00               0.00    0.00              
+[38897]faa_shared_bench                	   4153.71	<calculating>
+faa_shared_bench                   38897  7973.52   99.93  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  8006.11   99.95  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7991.39   99.94  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7963.55   99.93  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  8016.18   99.94  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  8008.75   99.94  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7980.48   99.94  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7944.66   99.86  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  6523.99   99.59  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  6950.76   99.56  0.00    0.00               0.00    0.00              
+[38897]faa_shared_bench                	   3876.73	<calculating>
+faa_shared_bench                   38897  7688.64   99.72  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7801.28   99.68  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7930.23   99.83  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7980.15   99.93  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7770.86   99.72  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7948.69   99.90  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7916.96   99.81  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7956.83   99.83  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7379.16   99.76  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7441.58   97.04  0.00    0.00               0.00    0.00              
+[38897]faa_shared_bench                	   3814.79	<calculating>
+faa_shared_bench                   38897  7629.47   96.99  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7226.46   93.55  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7366.06   96.04  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  6912.73   93.58  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7766.20   96.81  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  7828.81   99.52  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  8116.97   98.74  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  5926.79   97.80  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9511.56   99.69  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9655.76   99.81  0.00    0.00               0.00    0.00              
+[38897]faa_shared_bench                	   3926.96	<calculating>
+faa_shared_bench                   38897  9785.75   99.86  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9879.47   99.91  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9501.68   99.68  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  8499.48   99.79  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  5242.81   98.85  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  8163.29   99.41  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9548.53   99.71  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9877.32   99.89  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9561.58   99.87  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9838.05   99.89  0.00    0.00               0.00    0.00              
+[38897]faa_shared_bench                	   4091.13	    2973.1	<calculating>
+faa_shared_bench                   38897  9771.40   99.83  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9599.62   99.75  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9596.12   99.77  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9753.21   99.82  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9803.10   99.86  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9637.84   99.77  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9636.62   99.76  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9616.90   99.77  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9536.36   99.74  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9529.20   99.70  0.00    0.00               0.00    0.00              
+[38897]faa_shared_bench                	   4284.81	   3205.85	<calculating>
+faa_shared_bench                   38897  9145.34   99.58  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9495.38   99.71  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9044.39   99.74  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9657.08   99.79  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9741.41   99.81  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9808.75   99.87  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9683.96   99.80  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9864.57   99.88  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9668.91   99.79  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9540.15   99.78  0.00    0.00               0.00    0.00              
+[38897]faa_shared_bench                	   4360.67	    3394.2	<calculating>
+faa_shared_bench                   38897  9717.68   99.82  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9322.47   99.81  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9484.29   99.74  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9722.92   99.88  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9716.22   99.84  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9070.57   99.61  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  8795.08   99.33  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  8124.39   99.50  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9552.68   99.84  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9652.14   99.84  0.00    0.00               0.00    0.00              
+[38897]faa_shared_bench                	   4346.66	   3538.37	<calculating>
+faa_shared_bench                   38897  9883.10   99.91  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9870.04   99.92  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9665.08   99.82  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9136.56   99.60  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9454.60   99.71  0.00    0.00               0.00    0.00              
+faa_shared_bench                   38897  9384.06   99.71  0.00    0.00        

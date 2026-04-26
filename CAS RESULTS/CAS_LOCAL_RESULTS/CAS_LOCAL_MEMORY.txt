@@ -1,0 +1,4 @@
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+    free   active   specul inactive throttle    wired  prgable   faults     copy    0fill reactive   purged file-backed anonymous cmprssed cmprssor  dcomprs   comprs  pageins  pageout  swapins swapouts
+   33335   373756     4812   369151        0   138680    14332 2301825K 41835210  966574K  372768K 88804312      208148    539571   519015    88871 1329848K 1395788K 53343909  1480569  3532127  5983776 
+   29753   375706     6323   369538        0   139000    14662    25367      894    10553        0        0      210363    541204   518991    88870       24        0     2903        0        4        0 
