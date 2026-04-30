@@ -1,0 +1,16 @@
+# started on Mon Apr 27 15:41:37 2026
+
+
+ Performance counter stats for './full_bench 0 0 0 1 0 4':
+
+        11,981,061      cycles                                                                
+         9,406,587      instructions                     #    0.79  insn per cycle            
+            94,737      cache-misses                                                          
+                 3      context-switches                                                      
+
+       0.003349037 seconds time elapsed
+
+       0.005823000 seconds user
+       0.001164000 seconds sys
+
+
